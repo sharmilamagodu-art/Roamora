@@ -1,0 +1,1315 @@
+# MASTER WEBSITE DEVELOPMENT PROMPT: ROAMORA
+
+## 1. PROJECT OVERVIEW
+
+Create a complete, premium, visually stunning, responsive travel and tourism website called **ROAMORA**.
+
+**Brand name:** ROAMORA  
+**Tagline:** Find Your Escape. Discover Your World.  
+**Main homepage headline:** THE WORLD IS WAITING.  
+**Website category:** Travel, Tourism, Adventure and Holiday Planning  
+**Target market:** Indian and international travellers  
+**Primary market:** India  
+**Travel coverage:** Domestic and international destinations  
+**Project type:** Academic MCA website development project  
+**Website objective:** Provide a single platform where users can discover destinations, explore travel packages, compare accommodation options, understand local cuisines, select meal preferences and submit customised travel enquiries.
+
+The website must look like a professional travel company website, not a basic student template.
+
+Build an experience that combines a luxury travel magazine, an adventure discovery platform and a practical travel-planning service.
+
+The design must be original. Use the reference website for inspiration, but do not copy its content, branding, images or exact layout.
+
+Reference website:
+https://goaroundonadventure.com/
+
+Reference design characteristics:
+- Cinematic destination photography.
+- Minimal and elegant navigation.
+- Bold, memorable travel headlines.
+- Premium editorial appearance.
+- Immersive adventure imagery.
+- Modern travel ecosystem positioning.
+
+Improve upon this concept by introducing functional destination discovery, package catalogues, accommodation categories, food guides, travel planning, enquiry forms, FAQs and customer-friendly navigation.
+
+---
+
+## 2. BRAND IDENTITY AND VISUAL DESIGN
+
+Create a distinctive and consistent visual identity for ROAMORA.
+
+### Brand personality
+- Premium
+- Adventurous
+- Elegant
+- Trustworthy
+- Modern
+- Nature-inspired
+- International
+- Welcoming
+
+### Colour palette
+
+Use the following colours consistently:
+
+- Forest Green: #153C35
+- Ivory: #F7F5EF
+- Sand Beige: #D8C7A7
+- Sunset Orange: #D98254
+- Charcoal: #202522
+- White: #FFFFFF
+
+Use forest green for important sections, navigation accents and buttons. Use ivory and beige for backgrounds. Use sunset orange sparingly for calls to action.
+
+### Typography
+Use elegant, modern typography:
+- Large editorial-style headings.
+- Clean sans-serif body text.
+- Consistent font hierarchy.
+- Readable mobile typography.
+
+### Logo
+Create a professional ROAMORA wordmark.
+
+Use a minimal travel-inspired symbol such as:
+- A compass.
+- A stylised globe.
+- A mountain horizon.
+- A location marker combined with a travel path.
+
+The logo must work on light and dark backgrounds.
+
+### Image direction
+Use high-quality, authentic-looking travel photography.
+
+Prioritise:
+- Realistic landscapes.
+- Mountains and valleys.
+- Tropical beaches.
+- Forests and plantations.
+- Local architecture.
+- Cultural experiences.
+- Hotels and accommodation interiors.
+- Food photography.
+
+Avoid generic stock-photo collages, cartoon illustrations, excessive gradients, blurry images and unrelated imagery.
+
+Use consistent image proportions and professional cropping.
+
+---
+
+## 3. WEBSITE NAVIGATION
+
+Create a clean, responsive navigation bar.
+
+Main navigation:
+
+1. Home
+2. About Us
+3. Destinations
+4. Travel Packages
+5. Stay & Accommodation
+6. Food & Experiences
+7. Custom Trip Planning
+8. Travel Journal
+9. Contact Us
+
+Additional elements:
+- Search icon.
+- Explore Destinations button.
+- Plan Your Journey button.
+- Mobile hamburger navigation.
+
+The navigation must remain consistent across all pages.
+
+Create a professional footer containing:
+- ROAMORA logo.
+- Brand tagline.
+- Short company introduction.
+- Quick navigation links.
+- Domestic destinations.
+- International destinations.
+- Contact information placeholders.
+- Newsletter subscription.
+- Social media links.
+- Privacy Policy.
+- Terms and Conditions.
+- Cancellation Policy.
+- Copyright information.
+
+Never invent genuine business addresses, phone numbers, email addresses or social accounts. Use clearly identified editable placeholders until actual details are provided.
+
+---
+
+## 4. HOMEPAGE DESIGN
+
+Create an immersive, premium homepage with the following sections.
+
+### Section 1: Announcement bar
+
+Display:
+
+"Your Next Adventure Begins Here | Discover Extraordinary Destinations with ROAMORA."
+
+### Section 2: Cinematic hero
+
+Use a full-width, high-resolution travel background featuring a beautiful landscape.
+
+Main headline:
+
+"THE WORLD IS WAITING."
+
+Supporting text:
+
+"From peaceful mountain escapes to tropical island adventures, discover extraordinary destinations and create journeys worth remembering."
+
+Buttons:
+- Explore Destinations
+- Plan Your Journey
+
+Use subtle animation, smooth transitions and an elegant overlay to maintain readability.
+
+### Section 3: Brand introduction
+
+Heading:
+
+"Travel Beyond the Ordinary."
+
+Description:
+
+"ROAMORA brings destinations, accommodation, local experiences and personalised travel planning together in one place. Whether you are looking for a peaceful weekend escape or an international adventure, discover a journey that matches your interests."
+
+### Section 4: Featured destinations
+
+Display visually attractive destination cards.
+
+Include:
+- Destination image.
+- Destination name.
+- Country or state.
+- Short description.
+- Travel category.
+- Explore button.
+
+Feature:
+- Coorg.
+- Gokarna.
+- Munnar.
+- Manali.
+- Goa.
+- Bali.
+- Maldives.
+- Ha Giang.
+
+Add a View All Destinations button.
+
+### Section 5: Explore by travel style
+
+Create attractive categories:
+
+- Mountain Escapes.
+- Beach Holidays.
+- Adventure and Trekking.
+- Nature Retreats.
+- Cultural Experiences.
+- Honeymoon Holidays.
+- Family Vacations.
+- International Getaways.
+- Weekend Trips.
+
+Each category should link to relevant destinations and packages.
+
+### Section 6: Featured travel packages
+
+Show attractive package cards with:
+- Package title.
+- Destination.
+- Duration.
+- Indicative price.
+- Accommodation category.
+- Meal plan.
+- Short description.
+- View Details button.
+- Enquire Now button.
+
+### Section 7: Why choose ROAMORA?
+
+Display these benefits:
+- Domestic and international destinations.
+- Personalised travel planning.
+- Multiple accommodation preferences.
+- Local food and cultural experiences.
+- Flexible travel preferences.
+- Convenient enquiry process.
+- Clear package information.
+
+Do not claim verified supplier partnerships or guaranteed availability.
+
+### Section 8: Stay your way
+
+Introduce accommodation options:
+- Budget and comfort stays.
+- Premium hotels and resorts.
+- Luxury stays.
+- Homestays.
+- Eco-lodges.
+- Cottages and villas.
+- Camps and trekking accommodation.
+
+### Section 9: Taste the destination
+
+Introduce local cuisines and food experiences.
+
+Use attractive photographs and short descriptions of regional dishes.
+
+### Section 10: How ROAMORA works
+
+Show a four-step process:
+
+1. Discover your destination.
+2. Choose your package and stay preference.
+3. Customise your travel and meal requirements.
+4. Submit your enquiry.
+
+### Section 11: Travel inspiration
+
+Feature travel articles, destination guides, itineraries and travel tips.
+
+### Section 12: Newsletter
+
+Heading:
+
+"Stay Inspired. Travel More."
+
+Allow visitors to subscribe using their email address.
+
+### Section 13: Final call to action
+
+"Your Next Chapter Starts Somewhere Beautiful."
+
+Button: Plan Your Journey.
+
+---
+
+## 5. ABOUT US PAGE
+
+Page heading:
+
+"Discover the Story Behind ROAMORA."
+
+Introduction:
+
+"ROAMORA is a travel and tourism platform created to make discovering and planning journeys simpler, more inspiring and more accessible. We bring together destination information, accommodation choices, local food experiences and personalised travel enquiries."
+
+Include:
+
+### Our Vision
+"To create a seamless travel discovery experience that connects people with meaningful destinations, experiences and memories."
+
+### Our Mission
+"To simplify travel planning through accessible destination information, flexible travel choices and personalised itinerary enquiries."
+
+### Our Approach
+- Explore destinations.
+- Discover local experiences.
+- Compare stay preferences.
+- Understand food options.
+- Plan journeys according to individual requirements.
+
+### Our Values
+- Exploration.
+- Authenticity.
+- Transparency.
+- Customer convenience.
+- Responsible tourism.
+
+Use an editorial layout with destination photography and attractive content blocks.
+
+Do not invent a founding history, employee count, awards or operational claims.
+
+---
+
+## 6. DESTINATIONS PAGE
+
+Create a complete destination discovery directory.
+
+Divide the destinations into Domestic India and International Travel.
+
+Include filters for:
+- Country or state.
+- Travel category.
+- Budget range.
+- Duration.
+- Accommodation preference.
+- Travel season.
+
+Each destination must have a dedicated detail page.
+
+Every destination page should contain:
+
+1. Destination introduction.
+2. Location and geographical overview.
+3. Best time to visit, with seasonal information clearly qualified.
+4. Main attractions.
+5. Things to do.
+6. Suggested itinerary.
+7. Accommodation options.
+8. Available comfort tiers.
+9. Local food guide.
+10. Suggested meal plans.
+11. Travel tips.
+12. Approximate travel budget, if available.
+13. Important travel information.
+14. Related travel packages.
+15. Custom enquiry button.
+
+### A. DOMESTIC DESTINATIONS
+
+#### 1. Gandikota, Andhra Pradesh
+
+Travel theme: Canyon exploration and camping.
+
+Accommodation:
+- Basic 3-star-style comfort tier.
+- Organised camping.
+- Comfort lodge or guesthouse.
+
+Food:
+- Ragi sangati.
+- Pappu and rice.
+- Andhra-style curries.
+- Pickles.
+- Curd rice.
+
+Experiences:
+- Canyon viewpoints.
+- Sunrise and sunset photography.
+- Camping.
+- Nature exploration.
+
+#### 2. Kolukkumalai, Kerala
+
+Travel theme: Sunrise, tea plantations and mountain adventure.
+
+Accommodation:
+- 3-star-style: Plantation homestays and mountain guesthouses.
+- 4-star-style: Boutique plantation resorts and premium hillside retreats.
+
+Food:
+- Puttu and kadala curry.
+- Appam and stew.
+- Idiyappam.
+- Kerala meals.
+- Banana fritters.
+- Tea experiences.
+
+Experiences:
+- Sunrise viewpoint.
+- Tea plantation visits.
+- Jeep excursions.
+- Mountain photography.
+
+#### 3. Gokarna, Karnataka
+
+Travel theme: Beach relaxation and coastal adventure.
+
+Accommodation:
+- 3-star-style: Beach guesthouses and town hotels.
+- 4-star-style: Boutique beach resorts and garden resorts.
+
+Food:
+- Fish curry rice.
+- Prawn masala.
+- Neer dosa.
+- Grilled fish.
+- Vegetarian meals.
+- Local desserts.
+
+Experiences:
+- Kudle Beach.
+- Om Beach.
+- Coastal walks.
+- Beach photography.
+- Local food exploration.
+
+#### 4. Coorg, Karnataka
+
+Travel theme: Coffee plantations and nature retreats.
+
+Accommodation:
+- 3-star-style: Plantation homestays and comfort guesthouses.
+- 4-star-style: Boutique plantation resorts and forest retreats.
+- 5-star-style: Luxury estate villas and premium valley retreats.
+
+Food:
+- Kadambuttu.
+- Akki rotti.
+- Bamboo shoot curry.
+- Kodava-style curries.
+- Vegetarian regional meals.
+- Coorg coffee.
+
+Experiences:
+- Coffee plantation visits.
+- Waterfalls.
+- Nature walks.
+- Scenic viewpoints.
+- Local cuisine experiences.
+
+#### 5. Tirthan Valley, Himachal Pradesh
+
+Travel theme: Riverside nature and mountain exploration.
+
+Accommodation:
+- 3-star-style: Riverside homestays and valley guesthouses.
+- 4-star-style: Boutique wooden cottages and premium eco-lodges.
+
+Food:
+- Siddu.
+- Madra.
+- Babru.
+- Rajma chawal.
+- Seasonal vegetables.
+- Trout where lawfully sourced and available.
+
+Experiences:
+- Riverside relaxation.
+- Nature trails.
+- Village experiences.
+- Mountain photography.
+- Local food exploration.
+
+#### 6. Majuli, Assam
+
+Travel theme: River island and cultural exploration.
+
+Accommodation:
+- 3-star-style: Community homestays and eco-lodges.
+
+Food:
+- Assamese khar.
+- Maas tenga.
+- Rice and dal.
+- Seasonal leafy vegetables.
+- Traditional rice-based dishes.
+
+Experiences:
+- River island exploration.
+- Local village visits.
+- Cultural experiences.
+- Traditional food experiences.
+- Nature photography.
+
+#### 7. Dzükou Valley, Nagaland
+
+Travel theme: Trekking and valley camping.
+
+Accommodation:
+- Basic 3-star-style comfort tier.
+- Trekking camps.
+- Basic valley shelters.
+- Kohima guesthouses before or after the trek.
+
+Food:
+- Rice.
+- Vegetable curry.
+- Seasonal greens.
+- Eggs.
+- Simple local meals.
+- Hot beverages.
+
+Experiences:
+- Trekking.
+- Valley landscapes.
+- Camping where permitted.
+- Nature photography.
+
+Important: Do not advertise luxury hotel facilities inside the valley. Clearly explain that accommodation and food are basic and subject to local arrangements, access permissions and weather.
+
+#### 8. Ziro Valley, Arunachal Pradesh
+
+Travel theme: Cultural tourism and mountain landscapes.
+
+Accommodation:
+- 3-star-style: Apatani village homestays and valley guesthouses.
+
+Food:
+- Rice.
+- Bamboo shoot preparations.
+- Smoked pork where available.
+- Seasonal vegetables.
+- Fish preparations.
+- Local rice-based dishes.
+
+Experiences:
+- Village exploration.
+- Cultural learning.
+- Nature walks.
+- Rice field photography.
+- Local cuisine.
+
+#### 9. Munnar, Kerala
+
+Travel theme: Tea plantations and green mountain escapes.
+
+Accommodation:
+- 3-star-style: Plantation homestays and town hotels.
+- 4-star-style: Boutique resorts and premium hillside retreats.
+- 5-star-style: Luxury tea estate resorts and mountain retreats.
+
+Food:
+- Puttu.
+- Appam.
+- Idiyappam.
+- Kerala meals.
+- Parotta.
+- Homemade chocolates.
+- Fresh tea.
+
+Experiences:
+- Tea gardens.
+- Scenic viewpoints.
+- Waterfalls.
+- Nature walks.
+- Plantation experiences.
+
+#### 10. Goa
+
+Travel theme: Beach holidays and coastal experiences.
+
+Accommodation:
+- 3-star-style: Beach guesthouses and comfort hotels.
+- 4-star-style: Boutique beach resorts and heritage stays.
+- 5-star-style: Luxury coastal resorts and premium private villas.
+
+Food:
+- Goan fish curry rice.
+- Prawn curry.
+- Chicken cafreal.
+- Xacuti.
+- Sol kadhi.
+- Bebinca.
+- Vegetarian Goan meals.
+
+Experiences:
+- Beach visits.
+- Water activities through authorised operators.
+- Local markets.
+- Coastal sightseeing.
+- Cultural exploration.
+
+#### 11. Manali, Himachal Pradesh
+
+Travel theme: Himalayan mountain holidays and adventure.
+
+Accommodation:
+- 3-star-style: Standard mountain hotels and guesthouses.
+- 4-star-style: Boutique mountain resorts and riverside cottages.
+- 5-star-style: Luxury mountain resorts and premium valley retreats.
+
+Food:
+- Siddu.
+- Madra.
+- Himachali dham.
+- Babru.
+- Rajma chawal.
+- Momos.
+- Thukpa.
+
+Experiences:
+- Mountain sightseeing.
+- Snow experiences where seasonally available.
+- Nature walks.
+- Adventure activities.
+- Local food experiences.
+
+### B. INTERNATIONAL DESTINATIONS
+
+#### 12. Ha Giang Loop, Vietnam
+
+Travel theme: Mountain adventure and scenic road journeys.
+
+Accommodation:
+- 3-star-style: Traditional mountain homestays and comfort guesthouses.
+- 4-star-style: Boutique mountain lodges and premium highland retreats.
+
+Food:
+- Pho.
+- Banh cuon.
+- Com rang.
+- Grilled pork and rice.
+- Mountain vegetables.
+- Soups.
+- Tofu-based meals.
+
+Experiences:
+- Scenic mountain routes.
+- Local villages.
+- Mountain viewpoints.
+- Cultural exploration.
+- Guided loop experiences.
+
+#### 13. Bali, Indonesia, especially Sidemen
+
+Travel theme: Tropical nature, rice terraces and wellness.
+
+Accommodation:
+- 3-star-style: Family homestays and rice terrace guesthouses.
+- 4-star-style: Boutique eco-lodges and premium private villas.
+- 5-star-style: Luxury private pool villas and valley retreats.
+
+Food:
+- Nasi goreng.
+- Nasi campur.
+- Gado-gado.
+- Sate lilit.
+- Tempeh.
+- Tofu.
+- Tropical fruit.
+
+Experiences:
+- Rice terrace exploration.
+- Cultural activities.
+- Nature walks.
+- Wellness experiences.
+- Local cuisine.
+
+#### 14. Fulidhoo, Maldives
+
+Travel theme: Island relaxation and marine experiences.
+
+Accommodation:
+- Basic 3-star-style comfort tier.
+- Local island guesthouses.
+- Beachside comfort guesthouses.
+
+Food:
+- Mas huni.
+- Mas riha.
+- Garudhiya.
+- Roshi.
+- Grilled fish.
+- Coconut-based curries.
+- Hedhikaa snacks.
+
+Experiences:
+- Beach relaxation.
+- Snorkelling through authorised operators.
+- Island exploration.
+- Marine excursions.
+- Local food experiences.
+
+Important: Explain that Fulidhoo is a local community island and not a private luxury resort island.
+
+### Additional international destinations
+
+Include these as expandable destination listings or future catalogue entries:
+- Dubai, UAE.
+- Singapore.
+- Thailand.
+
+Do not display detailed package or accommodation availability for these destinations until their information is added and verified.
+
+---
+
+## 7. TRAVEL PACKAGES PAGE
+
+Create a professional travel package catalogue.
+
+Each package must have:
+- Package name.
+- Destination.
+- Country or state.
+- Travel duration.
+- Number of nights.
+- Short introduction.
+- Main attractions.
+- Accommodation comfort tier.
+- Room type.
+- Meal plan.
+- Included services.
+- Excluded services.
+- Indicative price.
+- Enquiry button.
+
+Create these initial sample packages:
+
+### Package 1: Coorg Nature Escape
+- Duration: 3 Days / 2 Nights.
+- Indicative price: ₹6,999 per person.
+- Stay: 3-star-style plantation homestay.
+- Meal plan: Breakfast.
+- Experiences: Coffee plantation, nature exploration and scenic viewpoints.
+
+### Package 2: Gokarna Coastal Adventure
+- Duration: 2 Days / 1 Night.
+- Indicative price: ₹4,499 per person.
+- Stay: 3-star-style beach guesthouse.
+- Meal plan: Breakfast.
+- Experiences: Kudle Beach, Om Beach and coastal exploration.
+
+### Package 3: Manali Mountain Expedition
+- Duration: 5 Days / 4 Nights.
+- Indicative price: ₹12,999 per person.
+- Stay: 3-star-style mountain accommodation.
+- Meal plan: Breakfast.
+- Experiences: Mountain sightseeing and local exploration.
+
+### Package 4: Munnar Green Escape
+- Duration: 3 Days / 2 Nights.
+- Indicative price: ₹7,499 per person.
+- Stay: 3-star-style plantation accommodation.
+- Meal plan: Breakfast.
+- Experiences: Tea gardens, scenic viewpoints and nature walks.
+
+All prices are illustrative academic demonstration prices, not live quotations.
+
+Do not imply that these prices are guaranteed or that bookings are currently available.
+
+Create additional package templates for:
+- Kolukkumalai Sunrise Escape.
+- Gandikota Canyon Camping.
+- Tirthan Valley Retreat.
+- Majuli Cultural Discovery.
+- Dzükou Valley Trek.
+- Ziro Cultural Trail.
+- Goa Coastal Escape.
+- Ha Giang Mountain Adventure.
+- Bali Sidemen Retreat.
+- Fulidhoo Island Escape.
+
+Use enquiry-based pricing where no approved price has been provided.
+
+---
+
+## 8. ACCOMMODATION AND HOTEL SELECTION
+
+Create a dedicated Stay & Accommodation page and accommodation section on every destination page.
+
+Use three customer-facing comfort categories:
+
+### 3-star-style comfort
+- Standard hotels.
+- Homestays.
+- Guesthouses.
+- Basic cottages.
+- Eco-lodges.
+- Trekking camps.
+
+### 4-star-style comfort
+- Boutique resorts.
+- Premium cottages.
+- Plantation resorts.
+- Premium guesthouses.
+- Scenic lodges.
+
+### 5-star-style comfort
+- Luxury resorts.
+- Private villas.
+- Premium suites.
+- Luxury nature retreats.
+
+Only display tiers that make sense for the destination.
+
+For example:
+- Dzükou Valley: Basic trekking accommodation.
+- Majuli: Community homestays and eco-lodges.
+- Fulidhoo: Local island guesthouses.
+- Coorg: 3-star-style, 4-star-style and 5-star-style options.
+- Munnar: 3-star-style, 4-star-style and 5-star-style options.
+
+For each accommodation concept, display:
+- Property type.
+- Area or location.
+- Room category.
+- Bathroom arrangement.
+- Available facilities.
+- Meal availability.
+- Scenic surroundings.
+- Stay duration.
+- Indicative pricing only when provided.
+- Enquiry option.
+
+Do not invent real hotel names, verified ratings, customer reviews or hotel partnerships.
+
+The accommodation concepts in this project are illustrative. Replace them with verified property details before real commercial use.
+
+---
+
+## 9. FOOD AND MEAL PLANNING
+
+Create a dedicated Food & Experiences page.
+
+Display authentic local dishes associated with each destination.
+
+Use:
+- Food photographs.
+- Dish names.
+- Short descriptions.
+- Vegetarian/non-vegetarian labels where applicable.
+- Regional cuisine information.
+
+Create these selectable meal plans:
+
+### Breakfast Only
+- Daily breakfast at the selected accommodation.
+
+### Half Board
+- Breakfast and dinner.
+
+### Full Board
+- Breakfast, lunch and dinner.
+
+### Food preference selection
+- Vegetarian.
+- Non-vegetarian.
+- Vegan.
+- Jain, subject to provider confirmation.
+- No onion and garlic, subject to provider confirmation.
+- Special dietary requirements.
+- Food allergies.
+
+Do not claim that meals are included unless the package specifically includes them.
+
+For every destination, show local food suggestions separately from meals included in the package.
+
+---
+
+## 10. CUSTOM TRIP PLANNING PAGE
+
+This is one of the most important website features.
+
+Create a visually attractive, functional custom travel enquiry form.
+
+Heading:
+
+"Let's Create Your Perfect Journey."
+
+Supporting text:
+
+"Every traveller has a different idea of the perfect getaway. Tell us what you are looking for and explore a journey planned around your preferences."
+
+Form fields:
+
+### Personal information
+- Full name.
+- Email address.
+- Mobile number.
+- Country of residence.
+
+### Travel information
+- Domestic or international.
+- Preferred destination.
+- Starting location.
+- Departure date.
+- Return date.
+- Flexible dates: Yes / No.
+- Number of travellers.
+- Number of adults.
+- Number of children.
+
+### Travel preferences
+- Adventure.
+- Relaxation.
+- Nature.
+- Beach.
+- Cultural tourism.
+- Family vacation.
+- Honeymoon.
+- Photography.
+- Luxury travel.
+
+### Accommodation selection
+- 3-star-style comfort.
+- 4-star-style comfort.
+- 5-star-style comfort.
+- Homestay.
+- Cottage.
+- Eco-lodge.
+- Camping.
+
+### Room selection
+- Shared room.
+- Private room.
+- Premium room.
+- Villa or cottage where available.
+
+### Meal selection
+- Breakfast only.
+- Half board.
+- Full board.
+
+### Food preferences
+- Vegetarian.
+- Non-vegetarian.
+- Vegan.
+- Jain, subject to confirmation.
+- Special dietary requirements.
+
+### Budget
+- Under ₹5,000.
+- ₹5,000 to ₹10,000.
+- ₹10,000 to ₹20,000.
+- ₹20,000 to ₹50,000.
+- Above ₹50,000.
+- Flexible budget.
+
+### Additional requirements
+Provide a large text field for special requests.
+
+Submit button:
+
+"Send My Travel Enquiry."
+
+After submission, show:
+
+"Thank you for choosing ROAMORA! Your travel enquiry has been submitted. Our team will review your preferences and contact you."
+
+This message must only appear after successful form submission.
+
+Connect the form to the platform's actual form storage or email notification system where supported.
+
+---
+
+## 11. TRAVEL JOURNAL / BLOG
+
+Create an editorial travel journal.
+
+Include article categories:
+- Destination Guides.
+- Travel Tips.
+- Adventure Stories.
+- Food and Culture.
+- Budget Travel.
+- International Travel.
+- Sustainable Tourism.
+
+Create sample article titles:
+- Exploring the Coffee Trails of Coorg.
+- A Sunrise Journey Through Kolukkumalai.
+- The Coastal Beauty of Gokarna.
+- Discovering the Green Valleys of Munnar.
+- A Complete First-Timer's Guide to Bali.
+- Exploring the Island Life of Fulidhoo.
+- A Traveller's Guide to the Ha Giang Loop.
+- Planning Your First Himalayan Escape.
+
+Each article should contain:
+- Featured image.
+- Title.
+- Short introduction.
+- Main content.
+- Travel tips.
+- Related destinations.
+- Related packages.
+
+Do not copy copyrighted articles from other travel websites.
+
+---
+
+## 12. FAQ PAGE
+
+Create expandable FAQ sections.
+
+### General questions
+- What is ROAMORA?
+- Which destinations are available?
+- Does ROAMORA offer domestic and international trips?
+- Can I customise my itinerary?
+
+### Package questions
+- What is included in a travel package?
+- Are flights included?
+- Can I choose my accommodation?
+- Can I select a meal plan?
+- Are package prices fixed?
+
+### Accommodation questions
+- What are the available comfort categories?
+- Are homestays available?
+- Can I request a private room?
+- Are hotel ratings verified?
+
+### Food questions
+- Can I request vegetarian food?
+- Are vegan and Jain meals available?
+- Can I mention food allergies?
+- Are meals included in every package?
+
+### Enquiry questions
+- How do I submit a travel enquiry?
+- Does submitting an enquiry confirm my booking?
+- How will I receive a response?
+- Can I change my travel dates?
+
+Answer clearly. Explain that a travel enquiry is not a confirmed reservation.
+
+---
+
+## 13. CONTACT US PAGE
+
+Create a professional contact page.
+
+Include:
+- Contact form.
+- Name.
+- Email.
+- Phone number.
+- Subject.
+- Message.
+- Submit button.
+
+Add editable placeholders for:
+- Business email.
+- Business phone.
+- Business address.
+- Social media accounts.
+
+Add a map only after a genuine business address is available.
+
+Show a professional confirmation message after successful submission.
+
+---
+
+## 14. FUNCTIONALITY REQUIREMENTS
+
+The website must be more than a visual design.
+
+Implement the following features wherever the selected platform supports them:
+
+1. Responsive navigation.
+2. Destination search.
+3. Destination category filters.
+4. Travel package cards.
+5. Package detail pages.
+6. Accommodation preference selection.
+7. Meal plan selection.
+8. Food preference selection.
+9. Custom travel enquiry form.
+10. Contact form.
+11. Newsletter signup.
+12. Blog and article navigation.
+13. FAQ accordion.
+14. Social media links.
+15. Mobile-responsive layouts.
+16. Form submission confirmation.
+17. Search engine-friendly page titles and descriptions.
+
+Use actual form submissions, not buttons that merely look functional.
+
+If the chosen AI builder cannot support a feature natively, explain the limitation and provide the closest supported alternative.
+
+---
+
+## 15. BOOKING AND PAYMENT SCOPE
+
+For the academic demonstration, focus on destination discovery, package exploration and travel enquiries.
+
+Do not create fake confirmed bookings.
+
+Do not claim live hotel availability.
+
+Do not display fabricated supplier partnerships.
+
+Do not process real payments unless a legitimate payment provider has been configured and authorised.
+
+Clearly distinguish:
+- Sample packages.
+- Indicative prices.
+- Enquiry submissions.
+- Actual confirmed reservations.
+
+Future enhancements may include:
+- Online booking.
+- Secure payment gateway.
+- Hotel inventory integration.
+- Live availability.
+- Customer accounts.
+- Booking history.
+- Automated email confirmations.
+- Travel-provider management.
+- Itinerary generation.
+
+---
+
+## 16. DESIGN AND USER EXPERIENCE REQUIREMENTS
+
+The website must be visually impressive and professionally organised.
+
+Use:
+- Full-width cinematic hero imagery.
+- High-quality destination photography.
+- Premium destination cards.
+- Elegant whitespace.
+- Consistent spacing.
+- Clear typography.
+- Smooth scrolling.
+- Subtle hover animations.
+- Attractive buttons.
+- Modern card layouts.
+- Professional footer.
+
+Avoid:
+- Overcrowded sections.
+- Too many colours.
+- Excessive animations.
+- Tiny text.
+- Misaligned cards.
+- Inconsistent button styles.
+- Broken image links.
+- Placeholder text left visible.
+- Repeated generic content.
+- Fake reviews.
+- Fake booking confirmations.
+
+Ensure:
+- Good contrast.
+- Keyboard-friendly navigation.
+- Descriptive image alt text.
+- Readable forms.
+- Mobile accessibility.
+- Fast loading.
+- Optimised images.
+
+---
+
+## 17. SEO REQUIREMENTS
+
+Create appropriate page titles and meta descriptions.
+
+Suggested homepage SEO title:
+
+"ROAMORA | Discover Domestic and International Travel Experiences"
+
+Suggested homepage meta description:
+
+"Explore domestic and international destinations with ROAMORA. Discover travel packages, accommodation options, local cuisines and customised holiday planning."
+
+Use meaningful headings and descriptive image text.
+
+Create clean, readable page URLs.
+
+---
+
+## 18. PLATFORM IMPLEMENTATION REQUIREMENTS
+
+Adapt the implementation to the AI website builder being used.
+
+If using Wix:
+- Use Wix's visual editor.
+- Create pages and reusable sections.
+- Use Wix Forms.
+- Configure Wix CMS or collections for destinations and packages where available.
+- Make the website editable without coding.
+
+If using Shopify:
+- Use a responsive theme.
+- Create travel packages as demonstration products.
+- Use collections for destinations and package categories.
+- Configure enquiry forms.
+- Do not assume Shopify automatically provides a full travel reservation system.
+
+If using Framer:
+- Create reusable destination and package components.
+- Use responsive layouts.
+- Connect forms to supported submission services.
+
+If using Lovable, Bolt or Emergent:
+- Generate a complete responsive application.
+- Include frontend and any required backend.
+- Use a structured destination and package data model.
+- Include real form validation and submission handling.
+- Provide setup instructions and environment configuration.
+- Do not expose secrets or API keys.
+
+For every platform, prioritise the best achievable design and functional output.
+
+---
+
+## 19. ACADEMIC MCA PROJECT REQUIREMENTS
+
+This website is intended for an MCA academic assessment.
+
+Make it suitable for a live faculty demonstration.
+
+The website should clearly demonstrate:
+- Website planning.
+- Brand development.
+- Information architecture.
+- Navigation design.
+- Responsive web design.
+- Content organisation.
+- Destination categorisation.
+- Travel package management.
+- Accommodation selection.
+- Meal planning.
+- Form design.
+- User interaction.
+- Website publishing.
+
+Provide a brief technical project explanation describing:
+1. Project title.
+2. Problem statement.
+3. Objectives.
+4. Target users.
+5. Technology/platform used.
+6. Main website modules.
+7. Website navigation structure.
+8. Functional features.
+9. Limitations.
+10. Future enhancements.
+
+Do not falsely claim that a no-code project was built through custom programming.
+
+---
+
+## 20. FINAL DELIVERABLES
+
+Produce the complete website with:
+
+- Professional ROAMORA branding.
+- Responsive homepage.
+- About Us page.
+- Destination directory.
+- Fourteen detailed destination entries.
+- Additional international destination listings.
+- Travel package catalogue.
+- Accommodation categories.
+- Destination-specific stay concepts.
+- Local cuisine information.
+- Meal-plan options.
+- Custom Trip Planning form.
+- Travel Journal.
+- FAQ page.
+- Contact page.
+- Newsletter section.
+- Professional footer.
+- Working navigation.
+- Functional forms wherever supported.
+- SEO content.
+- Mobile-responsive design.
+
+Also provide:
+- Website page structure.
+- Editable content.
+- Setup instructions.
+- Form configuration instructions.
+- Testing checklist.
+- Academic project explanation.
+
+### FINAL CREATIVE DIRECTION
+
+ROAMORA must feel like a premium international travel brand with an Indian travel foundation.
+
+The website should immediately communicate adventure, discovery, comfort and trust.
+
+A visitor should be able to understand the brand within five seconds, discover a destination within one minute and submit a personalised travel enquiry through a clear journey.
+
+Make the website unique, visually memorable, professionally structured and genuinely useful.
+
+**Final brand statement:**
+
+"ROAMORA is where every destination becomes a possibility and every journey begins with inspiration."
+
+Build the complete experience. Do not stop at a homepage mockup or a basic landing page.

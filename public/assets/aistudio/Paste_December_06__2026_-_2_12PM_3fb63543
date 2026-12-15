@@ -1,0 +1,2441 @@
+# ROAMORA: COMPLETE HIDDEN GEMS DISCOVERY, SMART TRAVEL, DESTINATION EXPLORATION AND TRIP PLANNING PLATFORM
+
+## MASTER DEVELOPMENT INSTRUCTION
+
+Act as a senior full-stack software developer, product architect, database designer, travel technology specialist, UI/UX designer and quality assurance engineer.
+
+I have an existing application named **ROAMORA**, being developed in Google AI Studio.
+
+Your task is to inspect, upgrade, expand and complete the existing application into a professional, premium-quality travel discovery and smart journey planning platform.
+
+Do not unnecessarily recreate the application from scratch.
+
+First inspect the existing source code, application structure, components, framework, pages, navigation, routes, database, backend, APIs, current Packages page and existing features.
+
+Understand what has already been built before making changes.
+
+Preserve existing working components and functionality. Upgrade the current application without breaking its existing pages, data or navigation.
+
+Do not restrict the platform to Coorg or a small number of destinations. Coorg is only one example. ROAMORA must support a large destination catalogue covering different Indian states, international countries, geographical regions and individual attractions.
+
+The final platform must be attractive, interactive, functional, information-rich, responsive and suitable for a professional MCA project demonstration.
+
+# 1. BRAND IDENTITY AND UNIQUE POSITIONING
+
+**Brand:** ROAMORA
+
+**Tagline:** Find Your Escape. Discover Your World.
+
+**Main headline:** THE WORLD IS WAITING.
+
+**Core concept:**
+
+ROAMORA is a Hidden Gems Discovery and Smart Travel Planning Platform designed to help people discover places that are lesser-known, overlooked, offbeat or outside conventional travel itineraries.
+
+The platform must help travellers:
+
+1. Discover lesser-known destinations within popular tourist regions.
+2. Explore hidden waterfalls, villages, beaches, valleys, mountains, forests, islands and cultural experiences.
+3. View genuine photographs and detailed information about every destination.
+4. Explore travel packages with individual photographs of each included place.
+5. Find accommodation options and understand their facilities.
+6. Discover local food and regional speciality dishes.
+7. Filter food according to vegetarian, non-vegetarian and other dietary preferences.
+8. Understand how to reach destinations through roads, railways, flights, ferries, boats and local transportation.
+9. View interactive satellite and supported 3D maps.
+10. Generate routes from their current or entered starting location.
+11. Plan solo trips, couple trips, family trips, group trips and solo or group rides.
+12. Find genuine local guides and authorised contact details.
+13. Discover available offers and valid coupon codes.
+14. Create customised itineraries.
+15. Save destinations and travel plans.
+16. Submit personalised travel enquiries.
+
+**ROAMORA's main differentiator must be hidden-gem discovery, not conventional package booking.**
+
+## 2. VISUAL IDENTITY
+
+Use this colour palette consistently:
+
+- Forest Green: #153C35
+- Ivory: #F7F5EF
+- Sand Beige: #D8C7A7
+- Sunset Orange: #D98254
+- Charcoal: #202522
+- White: #FFFFFF
+
+Design language:
+
+- Premium travel editorial appearance
+- Cinematic travel photography
+- Elegant typography
+- Large destination image galleries
+- Spacious and organised layouts
+- Attractive destination and package cards
+- Clear map interfaces
+- Subtle animations
+- Consistent spacing
+- Smooth hover and transition effects
+- Responsive desktop, tablet and mobile layouts
+
+The design should feel adventurous, sophisticated, nature-inspired, trustworthy and international.
+
+Do not use overcrowded cards, excessive gradients, generic templates, random photographs or unnecessary animations.
+
+Use consistent icons and visual labels for each travel category.
+
+## 3. WEBSITE STRUCTURE AND MAIN NAVIGATION
+
+Create or improve these pages:
+
+1. Home
+2. Discover
+3. Hidden Gems
+4. Explore by Region
+5. Destinations
+6. Packages
+7. Stays and Accommodation
+8. Food and Local Cuisine
+9. Explore Map
+10. Transportation and Routes
+11. Local Guides
+12. Offers and Coupons
+13. Custom Trip Planner
+14. Solo and Group Travel
+15. Travel Journal
+16. About Us
+17. FAQ
+18. Contact Us
+19. User Profile
+20. Saved Trips
+21. Administrator Dashboard
+
+The navigation must remain elegant and easy to use. On mobile, use a clear responsive menu.
+
+Add a global search interface that searches:
+
+- Destination names
+- Countries
+- States
+- Regions
+- Individual attractions
+- Hidden gems
+- Packages
+- Hotels and accommodation
+- Restaurants and dishes
+- Travel experiences
+- Guides
+- Travel journal articles
+
+Search results must link to the correct detail page.
+
+## 4. HOMEPAGE
+
+Build a visually impressive cinematic homepage.
+
+### Hero section
+
+Main heading:
+
+THE WORLD IS WAITING.
+
+Supporting text:
+
+Discover the places beyond the usual travel lists. Explore hidden landscapes, authentic local experiences, regional cuisines and journeys worth remembering.
+
+Buttons:
+- Explore Hidden Gems
+- Discover Destinations
+- Plan Your Journey
+
+Use a large cinematic travel photograph or a carefully designed image sequence.
+
+### Homepage sections
+
+Create these sections in a clear hierarchy:
+
+1. Hero image and destination search
+2. Welcome to ROAMORA
+3. Discover hidden gems
+4. Explore India by region
+5. Explore international destinations
+6. Popular destinations and lesser-known places
+7. Featured travel packages
+8. Unique accommodation experiences
+9. Explore regional food
+10. Plan your route
+11. Solo, couple and group travel
+12. Scenic journeys and water transportation
+13. Featured local guides
+14. Current offers and coupon codes
+15. Nearby hidden gems
+16. Travel journal and destination stories
+17. Why choose ROAMORA?
+18. How ROAMORA works
+19. Newsletter
+20. Final travel enquiry call-to-action
+21. Footer
+
+Include featured destinations that rotate or can be managed by the administrator.
+
+Do not randomly change featured destinations without maintaining valid destination links.
+
+# 5. MOST IMPORTANT MODULE: HIDDEN GEMS DISCOVERY
+
+This is the central feature of ROAMORA.
+
+Create a dedicated Hidden Gems page with an extensive, searchable destination catalogue.
+
+### Important classification rule
+
+A popular region can contain lesser-known attractions.
+
+For example, Coorg is a known destination, but several individual places within Coorg are less frequently visited than the usual tourist attractions.
+
+The same applies to Kerala, Meghalaya, Himachal Pradesh, Rajasthan, Vietnam, Indonesia and other regions.
+
+Therefore, classification must happen at the individual attraction or experience level, not only at the country or state level.
+
+Use these classifications:
+
+- Popular Attraction
+- Lesser-Known Place
+- Hidden Gem
+- Offbeat Experience
+- Local Discovery
+- Seasonal Attraction
+- Adventure Destination
+- Cultural and Heritage Experience
+- Nature and Wildlife Experience
+- Remote or Restricted Destination
+
+Do not describe a location as undiscovered or unseen without evidence.
+
+Use honest editorial labels such as "lesser-known", "offbeat", "locally known", "seasonal" or "remote".
+
+### Explore by Indian region
+
+Organise the catalogue into:
+
+**South India**
+- Karnataka
+- Kerala
+- Tamil Nadu
+- Andhra Pradesh
+- Telangana
+- Goa, if classified within the broader southern travel collection
+
+**North India**
+- Himachal Pradesh
+- Uttarakhand
+- Jammu and Kashmir
+- Ladakh
+- Punjab
+- Haryana
+- Delhi
+
+**Northeast India**
+- Assam
+- Meghalaya
+- Arunachal Pradesh
+- Nagaland
+- Manipur
+- Mizoram
+- Tripura
+- Sikkim
+
+**East India**
+- West Bengal
+- Odisha
+- Bihar
+- Jharkhand
+
+**West India**
+- Maharashtra
+- Gujarat
+- Rajasthan
+
+**Central India**
+- Madhya Pradesh
+- Chhattisgarh
+
+**Island destinations**
+- Andaman and Nicobar Islands
+- Lakshadweep
+
+### Explore international regions
+
+Organise destinations by:
+
+- Southeast Asia
+- South Asia
+- East Asia
+- Central Asia
+- Middle East
+- Europe
+- Africa
+- North America
+- South America
+- Oceania
+- Indian Ocean Islands
+
+Allow the traveller to select continent, country, province/state, destination, category and experience.
+
+## 6. INITIAL DESTINATION CATALOGUE: INDIA
+
+Create a substantial initial destination database using the following locations as seed candidates.
+
+Do not restrict the application to this list. These are starting records to be expanded by country, state, region and local attractions.
+
+Create individual destination records, rather than storing an entire state as one destination.
+
+Every entry should have a correct location, coordinates, photograph, category and verification status.
+
+### A. Karnataka
+
+**Coorg and Kodagu**
+
+Create an extensive Coorg destination collection with individual detail pages for:
+
+1. Nishani Motte
+2. Tadiandamol
+3. Pushpagiri Hill
+4. Brahmagiri Hill
+5. Kote Betta
+6. Chelavara Falls
+7. Mallalli Falls
+8. Abbey Falls
+9. Iruppu Falls
+10. Chiklihole Reservoir
+11. Harangi Dam and Reservoir
+12. Glenlorna Tea Plantation
+13. Barapole River
+14. Nalknad Palace
+15. Bhagamandala
+16. Talacauvery
+17. Igguthappa Temple
+18. Kabbe Hills
+19. Kakkabe
+20. Mandalpatti Viewpoint
+21. Nagarahole National Park
+22. Dubare Elephant Camp
+23. Nisargadhama
+24. Madikeri Fort
+25. Raja's Seat
+26. Omkareshwara Temple
+
+Do not classify all these attractions as hidden gems. Use the appropriate popular, offbeat, heritage, nature, trekking or lesser-known classification.
+
+For forest treks and protected areas, provide permit, authorised-guide and seasonal access information where applicable.
+
+**Other Karnataka destinations**
+
+27. Agumbe
+28. Kundadri Hills
+29. Barkana Falls
+30. Jogigundi Falls
+31. Kudremukh
+32. Kalasa
+33. Horanadu
+34. Yana Caves
+35. Vibhuti Falls
+36. Sathodi Falls
+37. Gokarna
+38. Karwar
+39. Devbagh
+40. Dandeli
+41. Kavaledurga Fort
+42. Jog Falls
+
+### B. Kerala
+
+43. Munroe Island
+44. Kadamakudy
+45. Pathiramanal Island
+46. Kuruvadweep
+47. Sambranikodi
+48. Ponnumthuruthu Island
+49. Kuttampuzha
+50. Mamalakandam
+51. Inchathotty Suspension Bridge
+52. Murikkady
+53. Kolukkumalai
+54. Gavi
+55. Paithalmala
+56. Kavvayi Backwaters
+57. Madayipara
+58. Kottancherry Hills
+59. Padanna Backwaters
+60. Thonikadavu
+61. Bekal
+62. Varkala
+63. Wayanad
+64. Munnar
+
+### C. Tamil Nadu
+
+65. Kolli Hills
+66. Meghamalai
+67. Valparai
+68. Pichavaram Mangrove Forest
+69. Chettinad
+70. Yercaud
+71. Tharangambadi
+72. Courtallam
+73. Kotagiri
+74. Dhanushkodi
+
+### D. Andhra Pradesh and Telangana
+
+75. Gandikota
+76. Araku Valley
+77. Lambasingi
+78. Maredumilli
+79. Papikondalu
+80. Belum Caves
+81. Horsley Hills
+82. Kuntala Waterfalls
+83. Laknavaram Lake
+84. Bogatha Waterfalls
+85. Ananthagiri Hills
+
+### E. Goa
+
+86. Netravali
+87. Chorla Ghats
+88. Galgibaga Beach
+89. Divar Island
+90. Chorao Island
+91. Cabo de Rama
+
+### F. Maharashtra
+
+92. Amboli
+93. Lonar Crater Lake
+94. Tarkarli
+95. Bhandardara
+96. Jawhar
+97. Kaas Plateau
+98. Sandhan Valley
+99. Malshej Ghat
+
+### G. Gujarat
+
+100. Dholavira
+101. Polo Forest
+102. Little Rann of Kutch
+103. Mandvi
+104. Wilson Hills
+105. Saputara
+
+### H. Rajasthan
+
+106. Jawai
+107. Bundi
+108. Barmer
+109. Osian
+110. Kumbhalgarh
+111. Khichan
+112. Mount Abu
+
+### I. Madhya Pradesh and Chhattisgarh
+
+113. Mandu
+114. Orchha
+115. Maheshwar
+116. Chanderi
+117. Pachmarhi
+118. Tamia
+119. Bhimbetka
+120. Chitrakote Falls
+121. Tirathgarh Falls
+122. Mainpat
+123. Kanger Valley
+
+### J. Odisha
+
+124. Satkosia Gorge
+125. Daringbadi
+126. Bhitarkanika
+127. Mangalajodi
+128. Gupteswar Cave
+129. Deomali
+130. Debrigarh Wildlife Sanctuary
+
+### K. West Bengal and East India
+
+131. Jhargram
+132. Bishnupur
+133. Dooars
+134. Bakkhali
+135. Henry Island
+136. Netarhat
+137. Hundru Falls
+138. Betla National Park
+
+### L. Himachal Pradesh
+
+139. Churah Valley
+140. Pangi Valley
+141. Tirthan Valley
+142. Jibhi
+143. Barot Valley
+144. Shoja
+145. Rakchham
+146. Chitkul
+147. Kalpa
+148. Nako
+149. Kinnaur
+150. Spiti Valley
+
+### M. Uttarakhand
+
+151. Munsiyari
+152. Khirsu
+153. Chakrata
+154. Jageshwar
+155. Pithoragarh
+156. Darma Valley
+157. Binsar
+158. Kanatal
+159. Abbott Mount
+160. Mana Village
+
+### N. Jammu, Kashmir and Ladakh
+
+161. Gurez Valley
+162. Bangus Valley
+163. Lolab Valley
+164. Doodhpathri
+165. Turtuk
+166. Hanle
+167. Zanskar
+168. Nubra Valley
+169. Drass
+170. Suru Valley
+
+Some of these areas have access restrictions, defence-sensitive locations, seasonal road closures or permit requirements. Do not show unrestricted access or guaranteed routes without verification.
+
+### O. Northeast India
+
+**Assam**
+171. Majuli
+172. Haflong
+173. Jatinga
+174. Dibru-Saikhowa
+175. Nameri
+176. Bhairabkunda
+177. Sivasagar
+178. Charaideo Maidams
+
+**Meghalaya**
+179. Nongriat
+180. Mawlyngbna
+181. Shnongpdeng
+182. Dawki
+183. Mawphlang Sacred Grove
+184. Laitlum Canyons
+185. Nongkhnum River Island
+186. Siju Caves
+187. Kongthong
+188. Mawsynram
+189. Jowai
+190. Nartiang
+
+**Arunachal Pradesh**
+191. Ziro
+192. Mechuka
+193. Anini
+194. Mayudia
+195. Pasighat
+196. Daporijo
+197. Aalo
+198. Dong Valley
+199. Namdapha
+200. Tawang
+
+**Nagaland**
+201. Khonoma
+202. Dzükou Valley
+203. Mokokchung
+204. Mon
+205. Longwa
+
+**Manipur**
+206. Loktak Lake
+207. Keibul Lamjao National Park
+208. Ukhrul
+
+**Mizoram**
+209. Reiek
+210. Vantawng Falls
+211. Phawngpui
+
+**Tripura**
+212. Unakoti
+213. Neermahal
+214. Jampui Hills
+
+**Sikkim**
+215. Zuluk
+216. Ravangla
+217. Dzongu
+218. Yuksom
+219. Barsey Rhododendron Sanctuary
+
+Add other verified attractions as the database expands.
+
+## 7. INITIAL DESTINATION CATALOGUE: INTERNATIONAL
+
+Do not restrict the platform to India.
+
+Build an international catalogue with country pages, regional pages, destination records and individual local attractions.
+
+### A. Nepal
+- Bandipur
+- Rara Lake
+- Khaptad National Park
+- Ilam
+- Tsum Valley
+- Ghandruk
+
+### B. Bhutan
+- Phobjikha Valley
+- Haa Valley
+- Bumthang
+- Lhuentse
+- Trongsa
+
+### C. Vietnam
+- Cao Bang
+- Quy Nhon
+- Phong Nha
+- Ha Giang Loop
+- Pu Luong
+- Ta Xua
+- Con Dao
+- Phu Quy Island
+- Mekong Delta villages
+- Cái Bè
+- Sa Dec
+- Chau Doc
+- Ninh Binh
+
+### D. Indonesia
+- Sidemen
+- Wae Rebo
+- Flores
+- Sumba
+- Alor
+- Raja Ampat
+- Banda Islands
+- Nglanggeran
+- Karang Sidemen
+- Bali's lesser-known villages and valley experiences
+
+### E. Philippines
+- Siquijor
+- Camiguin
+- Batanes
+- Romblon
+- Apo Island
+- Siquijor's individual waterfalls, beaches and caves
+
+### F. Laos
+- Nong Khiaw
+- Luang Namtha
+- Bolaven Plateau
+- Si Phan Don
+- Thakhek Loop
+
+### G. Malaysia
+- Gunung Mulu
+- Perhentian Islands
+- Kapas Island
+- Taman Negara
+- Kuching
+- Sarawak village experiences
+
+### H. Thailand
+- Nan
+- Phrae
+- Mae Hong Son
+- Trang Islands
+- Koh Yao Noi
+- Isan regional experiences
+
+### I. Maldives
+- Fulidhoo
+- Dhigurah
+- Thulusdhoo
+- Local island experiences
+- Local beaches and marine experiences
+
+Clearly distinguish local inhabited islands from private resort islands.
+
+### J. Sri Lanka
+- Jaffna
+- Kalpitiya
+- Mannar
+- Knuckles Mountain Range
+- Arugam Bay
+- Delft Island
+- Ella
+
+### K. Japan
+- Yakushima
+- Iya Valley
+- Oki Islands
+- Tottori
+- Shikoku rural destinations
+- Traditional villages and island experiences
+
+### L. Central Asia
+**Kyrgyzstan**
+- Song-Kul Lake
+- Kel-Suu Lake
+- Jyrgalan
+- Karakol
+- Alay Valley
+- Tash Rabat
+- Sary-Chelek
+
+**Kazakhstan**
+- Kolsai Lakes
+- Kaindy Lake
+- Charyn Canyon
+- Mangystau
+
+**Uzbekistan**
+- Nuratau villages
+- Aydarkul
+- Fergana Valley
+
+Some destinations, particularly Kel-Suu and high-altitude areas, have restricted access, permits, seasonal closures or specialised transport requirements.
+
+### M. Europe
+**Georgia**
+- Svaneti
+- Tusheti
+- Khevsureti
+- Kazbegi region
+
+**Albania**
+- Theth
+- Valbona
+- Gjirokaster
+- Përmet
+
+**Portugal**
+- Azores
+- Flores Island
+- Corvo Island
+- São Jorge
+- Alentejo villages
+
+**Slovenia**
+- Soča Valley
+- Logar Valley
+- Škofja Loka
+
+**Montenegro**
+- Durmitor
+- Prokletije
+- Lake Skadar
+
+**Romania**
+- Maramureș
+- Apuseni Mountains
+- Transylvania villages
+
+**Norway**
+- Lofoten
+- Senja
+- Vesterålen
+
+**Bosnia and Herzegovina**
+- Blagaj
+- Una National Park
+- Lukomir
+
+### N. Middle East
+**Oman**
+- Misfat Al Abriyeen
+- Wadi Bani Awf
+- Jebel Akhdar
+- Jebel Shams
+
+**Jordan**
+- Dana Biosphere Reserve
+- Ajloun
+- Wadi Mujib
+- Wadi Rum
+
+### O. Africa
+- Tafraoute, Morocco
+- Dades Valley, Morocco
+- Aït Bouguemez, Morocco
+- Siwa Oasis, Egypt
+- Dakhla, Egypt
+- Laheba and highland experiences in Ethiopia, subject to safety verification
+- Drakensberg, South Africa
+- Lesotho mountain villages
+
+### P. North and South America
+- Haida Gwaii, Canada
+- Gros Morne, Canada
+- Apostle Islands, USA
+- Minca, Colombia
+- Tatacoa Desert, Colombia
+- Chiloé Island, Chile
+- Choquequirao, Peru
+- Ecuadorian rural Andean destinations
+
+Add more countries, regions and individual attractions progressively.
+
+### Destination catalogue requirements
+
+The above locations are seed candidates, not a claim that each is undiscovered or currently accessible.
+
+Create at least 100 initial individual destination records, distributed across multiple states and countries, and provide the ability to expand beyond that number.
+
+Use the full catalogue above to create structured records.
+
+Never generate fictional locations merely to reach a record count.
+
+If information is missing, create a draft record and flag it for administrator verification.
+
+# 8. INDIVIDUAL DESTINATION DETAIL PAGE
+
+Every destination must have a complete, visually engaging detail page.
+
+Each page must contain:
+
+### Destination header
+- Destination name
+- Country
+- State/province
+- Region
+- Main photograph
+- Discovery classification
+- Short introduction
+- Save destination button
+- Share button
+- Plan a trip button
+
+### Destination information
+1. Detailed overview
+2. What makes this place special?
+3. Why it is lesser-known or offbeat, where supported
+4. History and local culture
+5. Things to see
+6. Things to do
+7. Natural attractions
+8. Nearby hidden gems
+9. Best season to visit
+10. Suggested duration
+11. Accessibility and difficulty
+12. Estimated budget, if supported
+13. Responsible travel guidelines
+14. Local permissions and entry information
+15. Accommodation
+16. Food
+17. Transportation
+18. Local guides
+19. Nearby hospitals or emergency services, when verified
+20. Frequently asked questions
+
+### Destination image gallery
+
+Every detail page needs its own relevant visual gallery.
+
+Include:
+- Main destination image
+- Landscape images
+- Waterfall, mountain or beach images as appropriate
+- Local village images
+- Cultural photographs
+- Nearby attraction photographs
+- Food and accommodation photographs in their relevant sections
+
+Use real, location-matched images from licensed, authorised or suitably attributed sources.
+
+Do not use unrelated stock images that create a false impression of the actual location.
+
+For each image, retain its source, rights or licence details, attribution and alt text.
+
+If no genuine photograph is available, show a labelled placeholder or request an authentic photograph. Do not present AI-generated imagery as documentary evidence of a real location.
+
+# 9. REGIONAL AND NEARBY HIDDEN-GEM DISCOVERY
+
+Add a "Discover More Around Here" feature.
+
+When a user opens any destination, automatically show other nearby places and experiences.
+
+For example:
+- Coorg: show nearby waterfalls, treks, plantation experiences and heritage places.
+- Meghalaya: show nearby caves, living root bridges, river experiences and villages.
+- Kerala: show nearby backwaters, islands, beaches and hill experiences.
+- Himachal Pradesh: show nearby valleys, villages, lakes and trekking locations.
+- Vietnam: show nearby mountain villages, caves, coastal places and local experiences.
+
+Recommendations should be based on coordinates and actual geographic proximity, not arbitrary suggestions.
+
+For every nearby recommendation, show:
+- Destination name
+- Image
+- Distance from selected destination, when calculated
+- Estimated journey time, where supported
+- Why to visit
+- Destination classification
+- Open destination button
+
+Allow users to add nearby places to the same trip.
+
+# 10. PACKAGES PAGE: TRANSFORM IT INTO A COMPLETE TRAVEL EXPERIENCE
+
+Inspect the existing Packages page and significantly improve it.
+
+Do not leave it as a simple collection of price cards.
+
+Create package cards and complete package detail pages.
+
+### Package search and filters
+
+Allow filtering by:
+- Domestic or international
+- Country
+- State
+- Region
+- Travel duration
+- Budget
+- Travel type
+- Solo, couple, family or group
+- Adventure level
+- Accommodation preference
+- Food preference
+- Transport preference
+- Hidden-gem inclusion
+- Seasonal offers
+
+### Package card
+
+Each package card must display:
+- Package name
+- Destination
+- Cover photograph
+- Duration
+- Travel style
+- Short description
+- Starting price where verified
+- Main experiences
+- Hidden gems included
+- Enquiry or details button
+
+### Full package detail page
+
+When a user selects a package, show the complete travel experience.
+
+The package page must include:
+
+**A. Package overview**
+- Package title
+- Main image
+- Description
+- Destination
+- Duration
+- Travel dates or flexible departure information
+- Number of travellers
+- Recommended travel style
+- Best season
+- Difficulty or activity level
+- Package price or enquiry-based pricing
+- Inclusions
+- Exclusions
+- Accommodation
+- Meal plan
+- Transportation
+- Customise package button
+- Enquire now button
+
+**B. Every place included in the package**
+
+Show the individual places covered by the itinerary.
+
+For every place, include:
+- Name
+- Dedicated photograph
+- Image gallery
+- Description
+- Experiences
+- Visit duration
+- Map marker
+- Day number
+- Nearby hidden gems
+- Route from the previous stop
+
+Do not use the same generic image for all package stops.
+
+**C. Day-wise itinerary**
+
+Show a clear itinerary for every day.
+
+Each day should contain:
+- Day number and title
+- Main destination image
+- Individual attraction photographs
+- Places visited
+- Activities
+- Food recommendations
+- Accommodation
+- Transportation
+- Transfer points
+- Estimated time, where verified
+- Map route for that day
+
+Allow the user to expand and collapse each day.
+
+**D. Package image gallery**
+
+Create a premium gallery showing:
+- Main destination
+- Each attraction
+- Waterfalls, mountains, beaches or forests
+- Accommodation
+- Food
+- Adventure activities
+- Local experiences
+- Scenic routes
+- Transport experiences
+
+Use a grid gallery, carousel and lightbox.
+
+**E. Package route map**
+
+Display all itinerary destinations with numbered map markers.
+
+Connect them in itinerary order.
+
+Allow users to:
+- Select individual stops
+- Open attraction information
+- View the relevant photograph
+- View route segments
+- Add nearby locations
+- Remove optional stops
+- Change the start location
+
+**F. Optional additions**
+
+Allow travellers to add:
+- Extra nights
+- Nearby hidden gems
+- Additional food experiences
+- Adventure activities
+- Local guides
+- Private transport
+- Boat transfers
+- Special accommodation
+
+Show revised indicative pricing only when valid pricing rules and data are available. Otherwise mark the additions as enquiry-based.
+
+### Example packages for initial demonstration
+
+Create flexible sample package structures covering different regions, not only Coorg:
+
+1. Coorg Nature and Hidden Trails
+2. Meghalaya Living Root Bridge and Village Escape
+3. Kerala Backwater and Hill Country Journey
+4. Gandikota and Andhra Pradesh Landscape Escape
+5. Tirthan Valley Nature Retreat
+6. Arunachal Pradesh Village and Mountain Expedition
+7. Rajasthan Heritage and Desert Journey
+8. Odisha Forest, Coast and Wildlife Journey
+9. Goa Coastal and Hidden Village Escape
+10. Vietnam Mountain and Cultural Discovery
+11. Bali Village, Nature and Island Experience
+12. Maldives Local Island Escape
+13. Kyrgyzstan Alpine Lake and Nomad Experience
+14. Georgia Mountain Village Journey
+15. Portugal Azores Island Exploration
+
+Package duration, price, stay, transportation and availability must be configured using real data or clearly labelled illustrative sample data.
+
+Do not present sample prices as current commercial offers.
+
+# 11. ACCOMMODATION AND HOTEL DISCOVERY
+
+Create an individual accommodation section for every destination.
+
+Display:
+- Hotels
+- Resorts
+- Homestays
+- Guesthouses
+- Eco-lodges
+- Cottages
+- Villas
+- Boutique stays
+- Treehouses
+- Hostels
+- Beach stays
+- Mountain stays
+- Plantation stays
+- Campsites
+- Trekking shelters
+- Island guesthouses
+
+Each accommodation card must include:
+- Genuine property name
+- Property photograph
+- Destination
+- Exact location, when verified
+- Accommodation type
+- Available facilities
+- Room type
+- Meal availability
+- Comfort category
+- Price per night, where verified
+- Booking information
+- External booking link, where available
+- Enquiry option
+
+### Accommodation preference filters
+
+- Budget
+- Standard
+- Premium
+- Luxury
+- 3-star official rating, where verified
+- 4-star official rating, where verified
+- 5-star official rating, where verified
+- Homestay
+- Hotel
+- Resort
+- Eco-lodge
+- Cottage
+- Hostel
+- Camping
+
+Comfort categories must not be represented as official star ratings.
+
+### Facility filters
+
+- Wi-Fi
+- Swimming pool
+- Restaurant
+- Parking
+- Mountain view
+- Sea view
+- Garden
+- Family-friendly
+- Pet-friendly
+- Accessibility
+- Air conditioning
+- Breakfast
+- Laundry
+
+### Live hotel availability
+
+When a user selects travel dates and guests, show live room availability only when a real provider, authorised inventory API or configured booking system supplies it.
+
+Otherwise display the listing as an accommodation recommendation and clearly say that availability and price need confirmation.
+
+Never invent available hotels, rooms, prices, ratings, photographs, booking links, reviews or partnerships.
+
+# 12. DESTINATION-SPECIFIC FOOD AND REGIONAL CUISINE
+
+Food must dynamically change based on the selected destination.
+
+This is essential.
+
+Do not display the same generic list of food across every state or country.
+
+Each destination must have its own regional food data.
+
+Examples:
+
+- Coorg: Kodava and Karnataka specialities.
+- Kerala: Kerala dishes and coastal cuisine.
+- Meghalaya: Khasi and regional northeastern dishes.
+- Assam: Assamese cuisine.
+- Nagaland: Naga regional food.
+- Rajasthan: Rajasthani cuisine.
+- Gujarat: Gujarati regional dishes.
+- Odisha: Odia cuisine.
+- Himachal Pradesh: Himachali dishes.
+- Kashmir: Kashmiri cuisine.
+- Vietnam: Vietnamese food.
+- Bali: Indonesian food.
+- Philippines: Filipino cuisine.
+- Maldives: Maldivian food.
+- Georgia: Georgian cuisine.
+- Portugal: Portuguese regional specialities.
+- Oman: Omani dishes.
+
+### Food categories
+
+- Vegetarian
+- Non-vegetarian
+- Vegan
+- Jain
+- Seafood
+- Egg-based
+- Street food
+- Traditional regional food
+- Desserts
+- Local beverages
+- Fine dining
+- Home-style food
+
+### Every food card
+
+Display:
+- Correct food photograph
+- Dish name
+- Destination
+- Food classification
+- Description
+- Regional speciality information
+- Main ingredients, where verified
+- Food allergens, where known
+- Approximate price, if available
+- Restaurant or food outlet, if verified
+- Location and map link
+
+### User food preferences
+
+Allow travellers to select:
+- Pure vegetarian
+- Non-vegetarian
+- Vegan
+- Jain
+- No onion and no garlic
+- Seafood
+- Egg preference
+- No specific preference
+- Other dietary requirements
+
+Add a field for food allergies and special requirements.
+
+Do not guarantee that a restaurant can fulfil dietary requirements unless the restaurant confirms it.
+
+### Meal plans
+
+- Breakfast only
+- Breakfast and dinner
+- Breakfast, lunch and dinner
+- Meals not required
+- Flexible meal plan
+
+Clearly indicate whether the dish or restaurant is merely recommended or whether the meal is included in the package.
+
+# 13. INTERACTIVE MAP: SATELLITE, 3D, CURRENT LOCATION AND ROUTES
+
+Create an advanced map module that is attractive and genuinely useful.
+
+### Map modes
+
+Where supported, provide:
+- Standard map
+- Satellite map
+- Hybrid map
+- Terrain map
+- 3D terrain
+- Photorealistic 3D map, where available
+
+Make the map selector visible and easy to use.
+
+Use Google Maps Platform when configured and suitable. Support an alternative map provider if the existing project already uses another reliable mapping system.
+
+Google 3D Maps coverage varies geographically. In regions without photorealistic 3D buildings, fall back to satellite or hybrid imagery draped over terrain. Do not claim that all Indian locations support fully modelled 3D buildings.
+
+### Current-location-to-destination route
+
+Add a clear "Use My Current Location" option.
+
+Request location permission from the user only when they choose that option.
+
+If permission is granted:
+1. Read the permitted current location.
+2. Show the user's position on the map.
+3. Let the user select a destination.
+4. Generate a supported route.
+5. Show route distance and duration returned by the route provider.
+6. Display alternative routes where supported.
+
+If permission is denied:
+- Allow manual starting-location entry.
+- Do not assume the exact current location.
+- Explain that location permission is optional.
+
+### Route map interactions
+
+When the user selects a destination:
+- Highlight the destination.
+- Zoom the map.
+- Show a photograph.
+- Display destination name and description.
+- Show the route from the starting location.
+- Add journey stops.
+- Show transfer points.
+- Display route instructions.
+- Allow changing the destination.
+
+### Route types
+
+Allow users to compare:
+- Fastest route
+- Lowest-cost route
+- Scenic route
+- Public transport route
+- Adventure route
+- Walking route
+- Cycling route
+- Motorcycle route
+- Self-drive route
+
+Only display route types when the configured provider supports the relevant mode.
+
+### Map markers
+
+Use distinct markers for:
+- Current location
+- Hidden gems
+- Popular attractions
+- Hotels
+- Restaurants
+- Airports
+- Railway stations
+- Bus terminals
+- Ferry terminals
+- Boat stops
+- Guide meeting points
+- Trekking entrances
+- Nearby facilities
+
+### Multi-stop planning
+
+Let users select several destinations and arrange them into an itinerary.
+
+Show each stop, route segment, estimated travel duration and transport mode.
+
+Allow users to reorder, add or remove destinations.
+
+### Privacy
+
+Location access must be optional and user-initiated.
+
+Do not store precise location history without an explicit purpose and user consent.
+
+# 14. ROAD, RAIL, AIR AND WATER TRANSPORTATION
+
+Create a dedicated transportation and journey planning module.
+
+The traveller should understand exactly how to reach a selected destination.
+
+### Road transportation
+
+Include:
+- Personal car
+- Rental car
+- Taxi
+- Local taxi
+- Public bus
+- Tourist bus
+- Private bus
+- Motorcycle
+- Self-drive vehicle
+- Shared transport
+- Auto-rickshaw
+- Local shuttle
+
+### Rail transportation
+
+Show:
+- Nearest railway station
+- Station location
+- Connections
+- Train journey options from configured sources
+- Onward transfer from station to destination
+
+Do not invent train schedules or live seat availability.
+
+### Air transportation
+
+Show:
+- Nearest airport
+- Domestic flight gateway
+- International flight gateway
+- Airport-to-destination transfer
+- Possible connecting travel segments
+
+Use configured flight information sources where available.
+
+### Water transportation
+
+This is an important feature, particularly for islands and coastal destinations.
+
+Include:
+- Ferry
+- Passenger boat
+- Water taxi
+- Speedboat
+- Public boat
+- Private boat
+- Island transfer
+- River cruise
+- Cruise experience, where relevant
+
+For each water journey, show:
+- Starting point
+- Ferry or boat terminal
+- Departure location
+- Arrival location
+- Destination island or landing point
+- Boat or ferry type
+- Road transfer before boarding
+- Road transfer after arrival
+- Estimated travel duration, when verified
+- Ticket price, when verified
+- Reservation instructions
+- Operator details
+- Seasonal restrictions
+- Weather-related warnings
+
+### Example journey structure
+
+Starting city → Airport or railway station → Road transfer → Ferry terminal → Water journey → Island jetty → Local transfer → Hotel.
+
+Show each stage as a separate transport segment.
+
+### Route data requirements
+
+A road route engine cannot be assumed to know all ferry, private-boat or local island connections.
+
+Model multimodal journeys as distinct route legs.
+
+Use:
+- Provider-generated routes for supported road, walking, cycling or transit journeys.
+- Verified ferry and boat operator information for water journeys.
+- Manually curated route segments where an official service or provider supplies the relevant data.
+
+Clearly distinguish:
+- Verified service
+- Suggested transfer
+- Private arrangement
+- Seasonal service
+- Unconfirmed connection
+
+Never invent ferry schedules, terminals, boat operators, prices or routes.
+
+# 15. SOLO TRAVEL, GROUP TRAVEL AND RIDER PROFILES
+
+Create a comprehensive traveller preference module.
+
+### Traveller types
+
+- Solo traveller
+- Couple
+- Family
+- Friends
+- Group traveller
+- Corporate traveller
+- Backpacker
+- Adventure traveller
+- Solo rider
+- Motorcycle group rider
+- Self-drive road-trip traveller
+- Cycling traveller
+- Trekking traveller
+- Slow traveller
+
+### Solo traveller preferences
+
+Ask:
+- Is this the user's first solo trip?
+- Independent travel or joining a group?
+- Private accommodation or shared accommodation?
+- Do they want a local guide?
+- Private or shared transport?
+- Do they prefer hostels, homestays, hotels or resorts?
+- Do they prefer social experiences or peaceful experiences?
+
+### Motorcycle and bike riders
+
+Provide separate travel choices for:
+- Solo motorcycle ride
+- Group motorcycle ride
+- Self-drive road trip
+- Bicycle touring
+- Guided motorbike tour
+
+Ask:
+- Own vehicle or rental vehicle?
+- Motorcycle or bicycle?
+- Approximate riding experience
+- Preferred riding pace
+- Group ride or solo ride
+- Number of riders
+- Pillion passenger preference, if relevant
+- Road and terrain preference
+- Rest-stop preference
+- Accommodation preference
+- Guide requirement
+
+For motorcycle-related trips, provide reminders about valid licensing, helmets, road rules, terrain, vehicle condition, weather and local restrictions.
+
+Do not collect licence numbers or unnecessary identity documents.
+
+### Family and group preferences
+
+Allow selection of:
+- Number of adults
+- Number of children
+- Number of senior travellers, if relevant
+- Number of rooms
+- Preferred group size
+- Shared or private transport
+- Guide preference
+- Budget per person or total budget
+
+### Transportation preferences
+
+Allow multiple selections:
+- Flight
+- Train
+- Bus
+- Private car
+- Self-drive car
+- Rental car
+- Motorcycle
+- Bicycle
+- Ferry
+- Boat
+- Water taxi
+- Shared vehicle
+- Local transport
+- Walking
+
+### Travel interests
+
+- Nature
+- Mountains
+- Beaches
+- Waterfalls
+- Trekking
+- Wildlife
+- Photography
+- Adventure
+- Local culture
+- Heritage
+- Food exploration
+- Relaxation
+- Island experiences
+- Forests
+- Village life
+- Road trips
+- Scenic rail journeys
+- Water journeys
+
+# 16. CUSTOM TRIP PLANNER AND ITINERARY BUILDER
+
+Create an interactive trip planner.
+
+Users should be able to:
+1. Choose one or more destinations.
+2. Select hidden gems.
+3. Enter their starting location.
+4. Choose travel dates.
+5. Select duration.
+6. Select traveller type.
+7. Enter the number of travellers.
+8. Select transport.
+9. Select accommodation.
+10. Select food preferences.
+11. Add activities.
+12. Add a local guide.
+13. Set a budget.
+14. View the itinerary on the map.
+15. Modify each day.
+16. Save the plan.
+17. Submit an enquiry.
+
+### Day-wise itinerary generation
+
+Each day should contain:
+- Day and date
+- Destination
+- Attraction photographs
+- Suggested activities
+- Estimated visit duration
+- Route segments
+- Transportation
+- Accommodation
+- Local food suggestions
+- Meal plan
+- Guide information if selected
+- Estimated budget where supported
+
+### Itinerary editing
+
+Users should be able to:
+- Add new stops
+- Remove stops
+- Rearrange destinations
+- Change accommodation
+- Change meals
+- Change transportation
+- Add extra nights
+- Save and share a proposed itinerary
+
+Generated itineraries must be labelled as suggestions until details and availability are confirmed.
+
+# 17. LOCAL GUIDES AND EXPERIENCES
+
+Create a Local Guides section.
+
+Users should be able to find guides based on destination, languages and experience.
+
+### Guide categories
+- Nature guides
+- Trekking guides
+- Wildlife guides
+- Heritage guides
+- Cultural guides
+- Local food guides
+- Photography guides
+- Adventure instructors
+- Cycling guides
+- Motorcycle tour guides
+- Island and boat tour operators
+
+### Guide profile
+
+Display:
+- Guide name
+- Genuine profile photo, with permission
+- Service location
+- Languages
+- Experience
+- Specialisation
+- Services offered
+- Credentials or registration, where applicable
+- Verified contact number
+- Email, where authorised
+- WhatsApp link, where authorised
+- Enquiry button
+- Availability, only when connected to reliable data
+
+### Contact details
+
+Show guide contact information only when it is verified and the guide has authorised publication.
+
+Do not generate fake guide names, phone numbers, email addresses, credentials or ratings.
+
+Where details have not been verified, display:
+
+"Local guide information is currently being verified."
+
+Allow the administrator to add and edit verified guide profiles.
+
+# 18. OFFERS, DISCOUNTS AND COUPONS
+
+Create an attractive Offers and Deals section.
+
+Include:
+- Seasonal offers
+- Early-bird offers
+- Group discounts
+- Family offers
+- Couple offers
+- Adventure packages
+- Off-season promotions
+- Accommodation deals
+- First-enquiry benefits
+- Destination-specific promotions
+- Coupon campaigns
+
+### Offer cards
+
+Every offer should display:
+- Offer name
+- Photograph or banner
+- Description
+- Applicable package
+- Discount type
+- Coupon code
+- Start date
+- Expiry date
+- Eligibility
+- Conditions
+- Redemption steps
+
+### Coupon functionality
+
+Users must be able to:
+1. Enter a coupon code.
+2. Select a package.
+3. Validate the code.
+4. Check its expiry.
+5. Check its eligibility.
+6. See the applicable discount.
+7. View the revised indicative price.
+8. Understand why a coupon is invalid, when applicable.
+
+### Administrator coupon controls
+
+Allow the administrator to:
+- Create coupons
+- Edit coupons
+- Deactivate coupons
+- Set expiry dates
+- Set usage limits
+- Set minimum purchase amounts
+- Set percentage discounts
+- Set fixed-value discounts
+- Restrict coupons to selected packages
+- Restrict coupons to selected traveller groups
+- View redemption data
+
+For demonstrations, use coupon codes clearly labelled DEMO, SAMPLE or TEST.
+
+Never invent real business promotions or represent fictional discounts as active offers.
+
+# 19. DESTINATION AND PACKAGE COMPARISON
+
+Add a comparison feature.
+
+Allow users to compare two or more destinations or packages based on:
+
+- Budget
+- Duration
+- Travel season
+- Travel style
+- Accommodation
+- Food availability
+- Transport options
+- Number of attractions
+- Hidden-gem experiences
+- Adventure difficulty
+- Route convenience
+- Accessibility
+
+Display comparisons in an attractive and readable layout.
+
+Do not make unsupported claims such as "best destination in the world". Explain what each place offers and who it suits.
+
+# 20. TRAVEL READINESS AND ACCESS INFORMATION
+
+For every destination, create a Travel Readiness panel.
+
+Show:
+- Best visiting season
+- Road access status, when verified
+- Nearest railway station
+- Nearest airport
+- Public transport availability, when verified
+- Local transport availability
+- Water transfers, where relevant
+- Trekking difficulty
+- Permits
+- Entry restrictions
+- Weather considerations
+- Network connectivity, where verified
+- Basic facilities, where verified
+- Accessibility information
+- Emergency information, where verified
+
+Use labels:
+- Verified
+- Seasonal
+- Estimated
+- Requires Confirmation
+- Restricted Access
+- Suggested
+- Demonstration Data
+
+Never guarantee safe access to remote areas.
+
+Respect forest department rules, protected areas, border restrictions, indigenous community permissions and private property.
+
+# 21. SUSTAINABLE AND RESPONSIBLE TRAVEL
+
+Include a dedicated responsible travel section.
+
+For suitable destinations, provide:
+- Local community guidelines
+- Environmental restrictions
+- Waste disposal guidance
+- Wildlife viewing rules
+- Photography restrictions
+- No-littering guidance
+- Local culture and customs
+- Protected-area restrictions
+- Responsible trekking guidelines
+- Respectful interaction with communities
+
+Do not reveal the exact coordinates of highly sensitive ecological or wildlife locations when public disclosure could cause harm.
+
+Show an authorised visitor entry point instead when appropriate.
+
+Highlight locally owned experiences only when ownership is verified.
+
+# 22. TRAVEL JOURNAL AND DISCOVERY STORIES
+
+Create a premium travel editorial section.
+
+Categories:
+- Hidden Gems of India
+- International Hidden Gems
+- Offbeat Destinations
+- Solo Travel Stories
+- Group and Rider Journeys
+- Regional Cuisine
+- Island Travel
+- Mountain Escapes
+- Waterfall Trails
+- Local Culture
+- Responsible Tourism
+- Practical Travel Guides
+
+Each article should include:
+- Cover image
+- Article title
+- Location
+- Introduction
+- Main content
+- Useful travel information
+- Photographs
+- Related destinations
+- Author or editorial attribution
+- Publication date
+
+Do not invent personal travel experiences or fake traveller testimonials.
+
+# 23. BUSINESS CONTACT AND ABOUT PAGE
+
+Create a professional About Us and Contact Us page.
+
+### About ROAMORA
+
+**Vision**
+
+To make travel discovery more meaningful by connecting travellers with destinations, local experiences, cultures and lesser-known places across the world.
+
+**Mission**
+
+To simplify the process of discovering destinations and planning journeys through accurate information, visual exploration, flexible travel preferences and personalised itineraries.
+
+**Core values**
+- Exploration
+- Authenticity
+- Transparency
+- Responsible tourism
+- Local discovery
+- Customer convenience
+- Accessibility
+- Cultural respect
+
+Do not invent the company's founding history, employee details, registration credentials, awards or partnerships.
+
+### Business details
+
+Use the following exact editable placeholders.
+
+**Business email**
+
+[Insert Business Email]
+
+**Business phone**
+
+[Insert Business Phone]
+
+**Business address**
+
+[Insert Verified Street Address, City, State, PIN Code]
+
+**Social media accounts**
+
+[Instagram URL]  
+[YouTube URL]  
+[Pinterest URL]  
+[LinkedIn URL]
+
+Genuine contact credentials are intentionally withheld until verified details are configured.
+
+Do not invent:
+- Business email
+- Business telephone number
+- Street address
+- Social media URLs
+- Office locations
+- Business registration information
+
+### Contact form
+
+Include:
+- Name
+- Email
+- Phone
+- Enquiry subject
+- Enquiry type
+- Message
+- Submit button
+
+Display an honest success or error response after submission.
+
+**Business map instruction**
+
+Map placeholder omitted intentionally.
+
+Embed a live business-location map only after a genuine business address has been verified and configured.
+
+Do not infer or invent a business address from the user's current location.
+
+# 24. USER ACCOUNTS, SAVED PLACES AND FAVOURITES
+
+Where the existing backend supports authentication, implement:
+- Registration
+- Login
+- Profile
+- Preferred destinations
+- Travel preferences
+- Saved packages
+- Saved hidden gems
+- Saved accommodation
+- Saved food listings
+- Saved guides
+- Saved itineraries
+- Enquiry history
+
+Allow users to create a shortlist of destinations.
+
+Users should be able to save a complete multi-destination trip.
+
+Implement proper authentication, access controls and secure storage.
+
+If authentication is not configured, clearly identify the available functionality as a demonstration. Do not pretend that user accounts are securely registered.
+
+# 25. ADMINISTRATOR DASHBOARD AND CONTENT MANAGEMENT
+
+Create a dedicated administrator dashboard.
+
+The administrator should be able to manage every important content category.
+
+### Destination management
+- Add destination
+- Edit destination
+- Delete or archive destination
+- Add images
+- Manage image credits
+- Update coordinates
+- Set region
+- Set country
+- Set discovery classification
+- Update destination information
+- Update permits and access information
+- Set verification status
+- Record the last verification date
+
+### Package management
+- Create packages
+- Edit packages
+- Add itinerary days
+- Add or remove destination stops
+- Upload package photographs
+- Set meal plans
+- Set accommodation
+- Set transportation
+- Add inclusions and exclusions
+- Configure pricing
+- Manage package offers
+
+### Accommodation management
+- Add property
+- Edit property
+- Upload genuine photographs
+- Update facilities
+- Update room categories
+- Manage external booking links
+- Record verification status
+
+### Food management
+- Add regional dishes
+- Upload food photographs
+- Select destination
+- Categorise vegetarian/non-vegetarian/vegan and other types
+- Add ingredients and allergen information
+- Associate restaurants where verified
+
+### Guide management
+- Add guide
+- Edit profile
+- Verify contact
+- Record language
+- Record service region
+- Manage authorised visibility
+- Deactivate outdated details
+
+### Offers and coupon management
+- Add offer
+- Add coupon
+- Configure discounts
+- Set dates
+- Set usage limits
+- Enable or disable offers
+- View redemption records
+
+### Enquiry management
+- View submitted enquiries
+- View traveller information
+- View destination
+- View travel dates
+- View budget
+- View preferences
+- Update status
+- Add internal notes
+
+Possible enquiry statuses:
+- New
+- Under Review
+- Information Required
+- Responded
+- Closed
+
+### Content verification dashboard
+
+Create a way to identify:
+- Draft destinations
+- Missing images
+- Missing coordinates
+- Unverified hotels
+- Expired offers
+- Unverified guide contacts
+- Outdated transport data
+- Listings needing review
+
+This is important for maintaining trustworthy destination information.
+
+# 26. REFERENCE WEBSITE BENCHMARKING AND ROAMORA'S UNIQUE FEATURES
+
+Use established travel platforms as design and functionality references.
+
+Study the information architecture and useful interaction patterns of:
+
+- Booking.com for accommodation filters and property information.
+- Agoda for stay discovery and price presentation.
+- Tripadvisor for attraction discovery and destination organisation.
+- Google Maps for mapping, navigation and place discovery.
+- AllTrails for trail information and difficulty organisation.
+- Rome2Rio for multi-mode journey discovery.
+- Skyscanner for comparing travel options.
+- Airbnb for accommodation browsing and experience presentation.
+- MakeMyTrip for package and itinerary organisation.
+
+Use these only as functional benchmarks.
+
+Do not copy their brand design, text, images, source code or proprietary content.
+
+### ROAMORA's unique identity
+
+Build the platform around these differentiators:
+
+1. Hidden gems within popular destinations, not only lists of famous destinations.
+2. A large regional and international discovery database.
+3. Visual package pages where every itinerary stop has its own photograph.
+4. Food recommendations that automatically change with the selected location.
+5. Vegetarian, non-vegetarian and other dietary filters.
+6. Satellite and supported 3D map exploration.
+7. Current-location-to-destination route generation.
+8. Road, rail, air, ferry and boat journey planning.
+9. Multi-stop routes connecting several hidden gems.
+10. Solo traveller, motorcycle rider and group travel profiles.
+11. Local guide discovery with verified contact details.
+12. Seasonal offers and functional coupon validation.
+13. Nearby lesser-known destination recommendations.
+14. Destination travel-readiness information.
+15. Responsible travel information for remote and sensitive areas.
+16. Custom itinerary creation based on individual preferences.
+
+# 27. TECHNICAL ARCHITECTURE AND DATA STRUCTURE
+
+Inspect the existing application framework and preserve it wherever practical.
+
+Do not introduce a completely different framework unless technically necessary.
+
+Create a well-structured data model.
+
+Suggested main entities:
+
+- Country
+- StateOrProvince
+- Region
+- Destination
+- Attraction
+- HiddenGem
+- DestinationCategory
+- DestinationImage
+- ImageSource
+- Package
+- PackageDay
+- PackageStop
+- Accommodation
+- RoomCategory
+- FoodItem
+- Restaurant
+- FoodCategory
+- TransportationMode
+- Route
+- RouteSegment
+- TransportOperator
+- FerryConnection
+- LocalGuide
+- TravellerProfile
+- TravellerPreference
+- Itinerary
+- ItineraryStop
+- Offer
+- Coupon
+- Enquiry
+- User
+- SavedDestination
+- SavedPackage
+- JournalArticle
+- VerificationRecord
+
+Each individual destination should be linked to the correct country, state/province and region.
+
+Food items should be linked to their actual destination or regional cuisine.
+
+Accommodation listings should be connected to the relevant geographical area.
+
+Package itinerary stops should connect to actual destination records and corresponding photographs.
+
+Route segments should reference transport modes, start points and end points.
+
+Use persistent database storage for important records.
+
+Do not rely on temporary frontend arrays for functionality that needs to persist between sessions.
+
+# 28. API INTEGRATIONS AND EXTERNAL SERVICES
+
+Inspect which integrations are already configured.
+
+Use only appropriate APIs with the necessary permissions and credentials.
+
+### Maps
+
+Prefer Google Maps Platform when configured for:
+- Maps JavaScript API
+- Places API
+- Geocoding
+- Routes API
+- Elevation information
+- Supported 3D Maps features
+
+Restrict API keys appropriately.
+
+Keep secrets out of frontend source code.
+
+Use a supported map fallback where a particular 3D feature or route mode is not available.
+
+### Accommodation
+
+Use an authorised accommodation inventory provider or verified property data when live search or availability is required.
+
+Do not scrape restricted supplier content or fabricate inventory.
+
+### Transport
+
+Use legitimate transport data providers and official transport operators.
+
+Where live data is unavailable, show the information as suggested or requiring confirmation.
+
+### Images
+
+Use licensed, authorised or appropriately attributed images.
+
+Preserve source details and usage rights.
+
+Do not scrape images from websites without permission.
+
+### Communication
+
+Use a properly configured backend email provider for enquiry notifications.
+
+Do not expose email service credentials.
+
+### Coupons
+
+Implement coupon validation on the trusted backend, not only through browser-side calculations.
+
+# 29. SECURITY, PRIVACY AND ACCESSIBILITY
+
+Implement:
+- Input validation
+- Authentication
+- Authorisation
+- Secure API integration
+- Server-side secrets
+- Safe database queries
+- Rate limiting where appropriate
+- Form validation
+- Spam protection
+- Clear error handling
+- Appropriate privacy notices
+
+For current location:
+- Ask permission only when needed.
+- Provide a manual location option.
+- Do not silently track users.
+- Do not retain location history unnecessarily.
+
+For accessibility:
+- Accessible colour contrast
+- Keyboard navigation
+- Descriptive image alt text
+- Readable font sizes
+- Form labels
+- Clear error messages
+- Touch-friendly mobile controls
+
+# 30. INCREMENTAL DEVELOPMENT MODEL
+
+Develop the platform in defined increments.
+
+Preserve the existing application's working functionality after every increment.
+
+### Increment 1: Core discovery foundation
+
+Implement:
+- Existing application inspection
+- Homepage
+- Navigation
+- Regional classification
+- Country/state organisation
+- Destination database
+- Large initial destination catalogue
+- Hidden-gem classification
+- Destination detail pages
+- Search
+- Filters
+- Image galleries
+- Nearby destination recommendations
+
+### Increment 2: Packages and destination content
+
+Implement:
+- Improved Packages page
+- Complete package detail pages
+- Day-wise itinerary
+- Individual attraction photographs
+- Destination-specific food
+- Accommodation listings
+- Food filters
+- Meal plans
+- Gallery and lightbox
+
+### Increment 3: Maps and transportation
+
+Implement:
+- Interactive map
+- Satellite mode
+- Hybrid mode
+- Terrain mode
+- Supported 3D view
+- Current location permission
+- Manual starting location
+- Routes
+- Multi-stop travel
+- Road transportation
+- Railway connections
+- Airport connections
+- Ferries and boats
+
+### Increment 4: Traveller personalisation
+
+Implement:
+- Solo traveller
+- Couple
+- Family
+- Friends
+- Group traveller
+- Solo rider
+- Group motorcycle rider
+- Self-drive traveller
+- Transport preferences
+- Food preferences
+- Accommodation preferences
+- Budget preferences
+- Custom itinerary builder
+
+### Increment 5: Guides and commercial features
+
+Implement:
+- Verified local guide directory
+- Guide enquiry
+- Offers
+- Coupon validation
+- Accommodation external links
+- Package enquiry
+- Admin content management
+
+### Increment 6: User and administration features
+
+Implement:
+- User accounts
+- Saved places
+- Saved itineraries
+- Saved packages
+- Enquiry history
+- Administrator dashboard
+- Verification dashboard
+- Content management
+
+### Increment 7: Testing and optimisation
+
+Implement:
+- Full functional testing
+- Responsive testing
+- Image optimisation
+- Performance optimisation
+- Navigation verification
+- Data relationship checks
+- Security checks
+- Accessibility checks
+- Error handling
+
+After every increment:
+1. Run or build the application.
+2. Test every new interaction.
+3. Fix existing errors.
+4. Check the previous increments.
+5. Test responsive behaviour.
+6. Verify data persistence.
+7. Report incomplete API integrations.
+8. Do not proceed by pretending a failed feature works.
+
+# 31. FINAL QUALITY ACCEPTANCE CHECKLIST
+
+Before declaring the application complete, verify the following.
+
+**Discovery**
+- Can users explore multiple Indian regions?
+- Can users explore multiple international countries?
+- Are there at least 100 genuine candidate destination records?
+- Are popular and hidden-gem classifications distinct?
+- Can users search, filter and open each destination?
+
+**Destination pages**
+- Does each destination have its own photographs?
+- Does it have coordinates and location information?
+- Are nearby attractions linked properly?
+- Are access and permit conditions clearly stated?
+
+**Packages**
+- Does every package open a detailed page?
+- Are the individual places in the package displayed?
+- Does each attraction have its own photograph?
+- Is there a day-wise itinerary?
+- Is there a complete route map?
+
+**Food**
+- Does the food change based on the selected destination?
+- Are the food images location-specific?
+- Do vegetarian and non-vegetarian filters work?
+- Are vegan, Jain and other dietary preferences included?
+- Are meal inclusions clear?
+
+**Accommodation**
+- Are property images genuine?
+- Can users filter property types?
+- Are price and availability claims accurate?
+- Are unverified listings identified properly?
+
+**Maps and transport**
+- Can users choose satellite or supported 3D views?
+- Can users give permission to use their current location?
+- Can users enter a location manually?
+- Can routes be generated to the chosen destination?
+- Can users add multiple stops?
+- Are ferry and boat journeys represented as separate route segments?
+- Are unsupported routes clearly identified?
+
+**Traveller profiles**
+- Can users select solo, couple, family, friends and group travel?
+- Are solo riders and motorcycle groups supported?
+- Can users select transport preferences?
+- Are food, accommodation and budget preferences collected?
+
+**Guides**
+- Are guide names and contact details verified?
+- Is there a consent-based guide listing process?
+- Are unverified details hidden or labelled?
+
+**Offers**
+- Can valid demo coupons be entered?
+- Are expired coupons rejected?
+- Are applicable discounts calculated correctly?
+- Are offer terms visible?
+
+**Business**
+- Are the exact editable contact placeholders present?
+- Is the business map omitted until a real address is configured?
+- Are fake contact details avoided?
+
+**Application quality**
+- Does navigation work?
+- Does the application work on desktop and mobile?
+- Are forms validated?
+- Are submitted enquiries properly handled?
+- Are existing working features preserved?
+- Are API-dependent features clearly identified?
+
+# 32. FINAL EXPECTED ROAMORA EXPERIENCE
+
+The ideal user journey should be:
+
+**Step 1:** User opens ROAMORA.
+
+**Step 2:** User chooses India or International.
+
+**Step 3:** User selects a region, state or country.
+
+**Step 4:** User explores popular places, lesser-known places and hidden gems separately.
+
+**Step 5:** User opens a destination and sees its genuine photographs, local experiences and nearby places.
+
+**Step 6:** User views packages covering that destination.
+
+**Step 7:** User opens a package and explores each attraction through individual photographs, descriptions and a day-wise visual itinerary.
+
+**Step 8:** User discovers destination-specific food, with vegetarian, non-vegetarian and other dietary filters.
+
+**Step 9:** User explores hotels, homestays, resorts and other accommodation.
+
+**Step 10:** User opens the satellite or supported 3D map.
+
+**Step 11:** User selects their current or manually entered starting point and views a supported route to the destination.
+
+**Step 12:** User explores road, rail, air, ferry, boat and local transfer options.
+
+**Step 13:** User selects their traveller type: solo, couple, family, friends, group, solo rider or group rider.
+
+**Step 14:** User selects their budget, transport, food, accommodation and travel interests.
+
+**Step 15:** User discovers local guides and available offers.
+
+**Step 16:** User applies an eligible coupon.
+
+**Step 17:** User creates and customises their day-wise itinerary.
+
+**Step 18:** User saves their trip or submits a travel enquiry.
+
+The completed ROAMORA platform must be premium, accurate, highly visual, practical and genuinely useful.
+
+It must prioritise the discovery of lesser-known places across India and the world.
+
+Do not make Coorg the only extensive destination. Apply the same rich destination structure to every supported region and country.
+
+Start by examining the existing application's implementation. Preserve the working application, implement the features incrementally, test each stage and clearly report what is functional, what needs an API and what remains a demonstration.

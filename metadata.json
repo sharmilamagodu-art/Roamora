@@ -1,0 +1,6 @@
+{
+  "name": "Northbeam Studio",
+  "description": "Independent digital design and web engineering studio building fast, clear websites, product interfaces, and brand systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

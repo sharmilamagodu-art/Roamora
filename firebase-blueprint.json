@@ -1,0 +1,181 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated traveller profile, preferences, wishlist, and role metadata.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "description": "Firebase Auth UID" },
+        "email": { "type": "string", "format": "email", "description": "User email address" },
+        "displayName": { "type": "string", "description": "Display name" },
+        "homeCity": { "type": "string", "description": "Default pickup/home city" },
+        "dietPreference": { "type": "string", "description": "Preferred dietary option" },
+        "currency": { "type": "string", "description": "Display currency preference" },
+        "role": { "type": "string", "enum": ["user", "admin"], "description": "Access role" },
+        "favourites": { "type": "array", "description": "Bounded list of saved destination IDs" },
+        "updatedAt": { "type": "string", "description": "ISO timestamp" }
+      },
+      "required": ["uid", "email", "role", "updatedAt"]
+    },
+    "BookingOrder": {
+      "title": "BookingOrder",
+      "description": "E-commerce travel package booking order with pricing breakdown, GST, deposit, and timeline.",
+      "type": "object",
+      "properties": {
+        "orderNumber": { "type": "string", "pattern": "^ROAM-[0-9]{4,8}$", "description": "Human-readable order code" },
+        "ownerUid": { "type": "string", "description": "Firebase Auth UID or guest marker" },
+        "status": {
+          "type": "string",
+          "enum": ["Order Placed", "Payment Received", "Booking Confirmed", "Trip Completed", "Cancelled", "Refunded"]
+        },
+        "paymentStatus": {
+          "type": "string",
+          "enum": ["Payment pending", "Deposit paid", "Paid in full", "Refunded"]
+        },
+        "contactName": { "type": "string" },
+        "contactEmail": { "type": "string", "format": "email" },
+        "contactEmailLower": { "type": "string" },
+        "contactPhone": { "type": "string" },
+        "pickupCity": { "type": "string" },
+        "totalInr": { "type": "number" },
+        "amountPaidInr": { "type": "number" },
+        "balanceDueInr": { "type": "number" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["orderNumber", "status", "paymentStatus", "contactEmailLower", "totalInr", "createdAt"]
+    },
+    "DepartureInventory": {
+      "title": "DepartureInventory",
+      "description": "Seat capacity and booked adjustment for a package departure Friday.",
+      "type": "object",
+      "properties": {
+        "packageId": { "type": "string" },
+        "departureDate": { "type": "string" },
+        "capacity": { "type": "number" },
+        "bookedSeats": { "type": "number" },
+        "bookedAdjustment": { "type": "number" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["packageId", "departureDate", "capacity", "bookedSeats"]
+    },
+    "SeatHold": {
+      "title": "SeatHold",
+      "description": "Temporary 15-minute checkout seat hold preventing overselling.",
+      "type": "object",
+      "properties": {
+        "sessionId": { "type": "string" },
+        "packageId": { "type": "string" },
+        "departureDate": { "type": "string" },
+        "seats": { "type": "number" },
+        "expiresAt": { "type": "number" }
+      },
+      "required": ["sessionId", "packageId", "departureDate", "seats", "expiresAt"]
+    },
+    "Coupon": {
+      "title": "Coupon",
+      "description": "Demo promotional discount code managed from Admin Console.",
+      "type": "object",
+      "properties": {
+        "code": { "type": "string" },
+        "label": { "type": "string" },
+        "type": { "type": "string", "enum": ["percent", "flat"] },
+        "value": { "type": "number" },
+        "expiresAt": { "type": "string" },
+        "active": { "type": "boolean" },
+        "eligibility": { "type": "string" }
+      },
+      "required": ["code", "label", "type", "value", "active"]
+    },
+    "OrderCounter": {
+      "title": "OrderCounter",
+      "description": "Atomic counter generating sequential ROAM-1001+ order numbers.",
+      "type": "object",
+      "properties": {
+        "nextNumber": { "type": "number" }
+      },
+      "required": ["nextNumber"]
+    },
+    "CustomDestination": {
+      "title": "CustomDestination",
+      "description": "Admin-added destination published live to the directory and weather forecast.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "stateOrCountry": { "type": "string" },
+        "region": { "type": "string", "enum": ["Domestic", "International"] },
+        "shortDescription": { "type": "string" },
+        "addedByAdmin": { "type": "boolean" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "name", "stateOrCountry", "region", "shortDescription"]
+    },
+    "CustomPackage": {
+      "title": "CustomPackage",
+      "description": "Admin-added bookable travel package linked to a destination.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "destinationId": { "type": "string" },
+        "destinationName": { "type": "string" },
+        "region": { "type": "string", "enum": ["Domestic", "International"] },
+        "nights": { "type": "number" },
+        "indicativePriceInr": { "type": "number" },
+        "addedByAdmin": { "type": "boolean" }
+      },
+      "required": ["id", "title", "destinationId", "destinationName", "region", "nights"]
+    },
+    "SiteConfigStorefront": {
+      "title": "SiteConfigStorefront",
+      "description": "No-code storefront customiser settings and hidden built-in place/package lists managed from Admin Console.",
+      "type": "object",
+      "properties": {
+        "settings": { "type": "object", "description": "Live hero copy, banner, deposit %, default seats, contact info, and demo UPI/bank config" },
+        "hiddenDestinationIds": { "type": "array", "description": "IDs of built-in destinations hidden from storefront" },
+        "hiddenPackageIds": { "type": "array", "description": "IDs of built-in packages hidden from storefront" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["settings", "hiddenDestinationIds", "hiddenPackageIds", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profile, preferences, and wishlist document."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/BookingOrder" },
+      "description": "Travel package booking orders keyed by orderNumber (e.g. ROAM-1001)."
+    },
+    "/departures/{departureKey}": {
+      "schema": { "$ref": "#/entities/DepartureInventory" },
+      "description": "Public seat availability per packageId__YYYY-MM-DD departure."
+    },
+    "/seatHolds/{holdId}": {
+      "schema": { "$ref": "#/entities/SeatHold" },
+      "description": "Short-lived checkout seat holds."
+    },
+    "/coupons/{couponCode}": {
+      "schema": { "$ref": "#/entities/Coupon" },
+      "description": "Active and inactive demo coupon codes."
+    },
+    "/meta/{docId}": {
+      "schema": { "$ref": "#/entities/OrderCounter" },
+      "description": "Sequential order number counter document."
+    },
+    "/destinations/{destId}": {
+      "schema": { "$ref": "#/entities/CustomDestination" },
+      "description": "Admin-created travel destinations displayed alongside curated places."
+    },
+    "/packages/{pkgId}": {
+      "schema": { "$ref": "#/entities/CustomPackage" },
+      "description": "Admin-created travel packages displayed alongside curated templates."
+    },
+    "/siteConfig/{configId}": {
+      "schema": { "$ref": "#/entities/SiteConfigStorefront" },
+      "description": "Publicly readable, admin-editable storefront configuration and hidden catalogue IDs."
+    }
+  }
+}
